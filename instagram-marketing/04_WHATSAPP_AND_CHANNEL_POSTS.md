@@ -20,6 +20,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/stop-spiraling
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/stop-spiraling-audiobook/upo1o3x59kDS52xOIg6B
 
@@ -28,9 +31,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Stop_Spiraling?id=QvkZEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/stop-spiraling
 ```
 
 ---
@@ -52,6 +52,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/somatic-pacing
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/somatic-pacing-audiobook/oh8YwXf7nPdM42c4amjG
 
@@ -60,9 +63,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Somatic_Pacing?id=xXcbEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/somatic-pacing
 ```
 
 ---
@@ -84,6 +84,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/healing-the-scarcity-mindset
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/healing-the-scarcity-mindset-audiobook/gbsUy9RuUMREED5fuFTb
 
@@ -92,9 +95,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Healing_The_Scarcity_Mindset?id=NZcbEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/healing-the-scarcity-mindset
 ```
 
 ---
@@ -116,6 +116,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/dopamine-reset-and-deep-focus
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/dopamine-reset-and-deep-focus-audiobook/0OoDHxWEdG2lNNbpAUjY
 
@@ -124,9 +127,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Dopamine_Reset_and_Deep_Focus?id=jxcdEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/dopamine-reset-and-deep-focus
 ```
 
 ---
@@ -148,6 +148,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/the-courage-to-disappoint
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/the-courage-to-disappoint-audiobook/FMq4yPQj8BY1CcSaafeA
 
@@ -156,9 +159,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=1WIhEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/the-courage-to-disappoint
 ```
 
 ---
@@ -180,6 +180,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/wired-for-security
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/wired-for-security-audiobook/We5ZO64fc78yTgapRRMp
 
@@ -188,9 +191,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=s7QiEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/wired-for-security
 ```
 
 ---
@@ -212,6 +212,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/mastering-the-emotional-storm
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/mastering-the-emotional-storm-audiobook/5Y6hOQqRHU1zSc4a2vid
 
@@ -220,9 +223,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=59glEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/mastering-the-emotional-storm
 ```
 
 ---
@@ -244,6 +244,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/the-procrastination-loop
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/the-procrastination-loop-audiobook/J6A32ugNYybFvpQ6Yn4e
 
@@ -252,9 +255,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=ghknEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/the-procrastination-loop
 ```
 
 ---
@@ -276,6 +276,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/thawing-the-freeze
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/thawing-the-freeze-audiobook/Q4N4nQufjtoEZGY8lokC
 
@@ -284,9 +287,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=15UqEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/thawing-the-freeze
 ```
 
 ---
@@ -308,6 +308,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/the-inability-to-rest
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/the-inability-to-rest-audiobook/qBubDX1BrUqKzykGhR48
 
@@ -316,9 +319,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=Ig0sEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/the-inability-to-rest
 ```
 
 ---
@@ -340,6 +340,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/the-midnight-nervous-system
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/the-midnight-nervous-system-audiobook/6yrBCzAWhxVJRY05oWn5
 
@@ -348,9 +351,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Midnight_Nervous_System?id=UdsuEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/the-midnight-nervous-system
 ```
 
 ---
@@ -372,6 +372,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/the-shame-collapse
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/the-shame-collapse-audiobook/xVjNhuNLLotGmkw8ZqFl
 
@@ -380,9 +383,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Shame_Collapse?id=_kExEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/the-shame-collapse
 ```
 
 ---
@@ -404,6 +404,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/the-phantom-alarm
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/the-phantom-alarm-audiobook/k6Ou7tzSkcXbcz8Tvlfq
 
@@ -412,9 +415,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Phantom_Alarm?id=RT8yEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/the-phantom-alarm
 ```
 
 ---
@@ -436,6 +436,9 @@ Inside, you'll learn:
 
 Available in Audiobook, eBook & Paperback:
 
+🌐 Official Book Page (All Formats):
+👉 https://www.somatic-library.com/books/the-social-hangover
+
 🎧 ElevenReader Audiobook:
 👉 https://elevenreader.io/audiobooks/the-social-hangover-audiobook/Isl2ldQ1r3KtFN6hTTpu
 
@@ -444,9 +447,6 @@ Available in Audiobook, eBook & Paperback:
 
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Social_Hangover?id=T7EzEgAAQBAJ
-
-🌐 Official Book Page (All Formats):
-👉 https://www.somatic-library.com/books/the-social-hangover
 ```
 
 ---
