@@ -5,7 +5,7 @@
 
 ## 1. Stop Spiraling
 
-`	ext
+```
 Sent a text 45 minutes ago and your chest is still burning? 📱💭
 
 Your nervous system is stuck in a threat loop — and reading more affirmations won't fix it.
@@ -34,7 +34,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 2. Somatic Pacing
 
-`	ext
+```
 Why that 3 PM espresso is making your brain fog worse, not better. 📱💭
 
 You're not lazy. You're running on an empty nervous system that no caffeine can fix.
@@ -63,7 +63,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 3. Healing The Scarcity Mindset
 
-`	ext
+```
 Checking your bank balance makes you feel physically sick? 📱💭
 
 It's not a budgeting problem. Your body learned to fear money before your mind did.
@@ -92,7 +92,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 4. Dopamine Reset and Deep Focus
 
-`	ext
+```
 Why you can't read 3 pages without picking up your phone. 📱💭
 
 Your attention isn't broken — it's been hijacked. This is the neuroscience of taking it back.
@@ -121,7 +121,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 5. The Courage to Disappoint
 
-`	ext
+```
 You say yes when your entire body is screaming no. 📱💭
 
 You lie awake agonizing over whether you offended someone by speaking up. That's not kindness — that's a survival reflex.
@@ -150,7 +150,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 6. Wired for Security
 
-`	ext
+```
 An unanswered text sends you into a spiral of panic? 📱💭
 
 You aren't crazy — your nervous system is trapped in attachment alarm. Here's the exit.
@@ -179,7 +179,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 7. Mastering the Emotional Storm
 
-`	ext
+```
 Minor annoyances make your blood boil in seconds? 📱💭
 
 Your body floods with adrenaline before your logical brain can speak — learn the 90-second vagal brake.
@@ -208,7 +208,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 8. The Procrastination Loop
 
-`	ext
+```
 You keep telling yourself you'll start tomorrow. 📱💭
 
 It's not a discipline problem. Avoidance is a nervous system freeze response to perceived threat.
@@ -237,7 +237,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 9. Thawing the Freeze
 
-`	ext
+```
 You look functional on the outside but feel completely numb inside. 📱💭
 
 Like you're watching your life through thick glass. That's not depression — that's your nervous system's emergency brake.
@@ -266,7 +266,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 10. The Inability to Rest
 
-`	ext
+```
 You sit down to relax and your chest tightens with unexplained panic. 📱💭
 
 You compulsively scrub counters, unable to survive ten minutes of stillness. You tell yourself you're driven. But you don't know how to stop.
@@ -295,7 +295,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 11. The Midnight Nervous System
 
-`	ext
+```
 Your head hits the pillow and your heart starts pounding. 📱💭
 
 You snap awake at 3 AM calculating how many hours until dawn. You've tried everything. Your body treats the dark like an interrogation room.
@@ -324,7 +324,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 12. The Shame Collapse
 
-`	ext
+```
 Someone calls your name and your body collapses inward before your mind registers the sentence. 📱💭
 
 You apologize reflexively for simply existing in a room. That's not humility — that's a biological survival reflex.
@@ -353,7 +353,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 13. The Phantom Alarm
 
-`	ext
+```
 A chest flutter sends you down a midnight medical Google spiral. 📱💭
 
 You check your pulse on your smartwatch obsessively. Doctors say you're fine. But your body won't stop screaming.
@@ -382,7 +382,7 @@ Available in eBook, Paperback & Audiobook:
 
 ## 14. The Social Hangover
 
-`	ext
+```
 You get home after a party and your brain launches a midnight autopsy of everything you said. 📱💭
 
 Aching jaw, drained mind, replaying every sentence. That's not introversion — it's a nervous system overload state.
