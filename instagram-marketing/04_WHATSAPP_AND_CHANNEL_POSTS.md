@@ -1,5 +1,5 @@
 # 📱 WHATSAPP & INSTAGRAM CHANNEL POSTS — ALL 14 BOOKS
-### Zero * or _ formatting | Ready to Copy-Paste with 👉 Link Emojis
+### Zero * or _ formatting | ElevenReader First | Ready to Copy-Paste
 
 ---
 
@@ -15,7 +15,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 STOP SPIRALING by Tarun Mankar
 The Anxiously Attached Person's Daily Toolkit for Calmer Relationships
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/stop-spiraling-audiobook/upo1o3x59kDS52xOIg6B
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HN23T4GD
@@ -23,12 +26,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Stop_Spiraling?id=QvkZEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/stop-spiraling-audiobook/upo1o3x59kDS52xOIg6B
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/stop-spiraling
-`
+```
 
 ---
 
@@ -44,7 +44,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 SOMATIC PACING by Tarun Mankar
 The High-Achiever's Daily Guide to Reclaiming Focus and Energy Without Burning Out
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/somatic-pacing-audiobook/oh8YwXf7nPdM42c4amjG
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HN53MBXP
@@ -52,12 +55,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Somatic_Pacing?id=xXcbEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/somatic-pacing-audiobook/oh8YwXf7nPdM42c4amjG
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/somatic-pacing
-`
+```
 
 ---
 
@@ -73,7 +73,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 HEALING THE SCARCITY MINDSET by Tarun Mankar
 A Daily Guide to Releasing Money Anxiety and Rewiring Your Scarcity Trauma
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/healing-the-scarcity-mindset-audiobook/gbsUy9RuUMREED5fuFTb
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HNJVFK7S
@@ -81,12 +84,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Healing_The_Scarcity_Mindset?id=NZcbEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/healing-the-scarcity-mindset-audiobook/gbsUy9RuUMREED5fuFTb
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/healing-the-scarcity-mindset
-`
+```
 
 ---
 
@@ -102,7 +102,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 DOPAMINE RESET AND DEEP FOCUS by Tarun Mankar
 Reclaiming Attention, Ending Brain Fog, and Mastering Unshakable Discipline
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/dopamine-reset-and-deep-focus-audiobook/0OoDHxWEdG2lNNbpAUjY
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HNXS4H2Q
@@ -110,12 +113,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_Dopamine_Reset_and_Deep_Focus?id=jxcdEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/dopamine-reset-and-deep-focus-audiobook/0OoDHxWEdG2lNNbpAUjY
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/dopamine-reset-and-deep-focus
-`
+```
 
 ---
 
@@ -131,7 +131,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THE COURAGE TO DISAPPOINT by Tarun Mankar
 Choosing Your Peace Over People's Expectations
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/the-courage-to-disappoint-audiobook/FMq4yPQj8BY1CcSaafeA
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HP8D7JRT
@@ -139,12 +142,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=1WIhEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/the-courage-to-disappoint-audiobook/FMq4yPQj8BY1CcSaafeA
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/the-courage-to-disappoint
-`
+```
 
 ---
 
@@ -160,7 +160,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 WIRED FOR SECURITY by Tarun Mankar
 Rewiring Anxious Attachment, Silencing Relationship Hypervigilance, and Finding Peace in Love
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/wired-for-security-audiobook/We5ZO64fc78yTgapRRMp
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HPH6QJWK
@@ -168,12 +171,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=s7QiEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/wired-for-security-audiobook/We5ZO64fc78yTgapRRMp
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/wired-for-security
-`
+```
 
 ---
 
@@ -189,7 +189,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 MASTERING THE EMOTIONAL STORM by Tarun Mankar
 Taming Emotional Flooding, Calming Instant Reactivity, and Finding Grounding Under Pressure
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/mastering-the-emotional-storm-audiobook/5Y6hOQqRHU1zSc4a2vid
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HQ4NXMK3
@@ -197,12 +200,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=59glEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/mastering-the-emotional-storm-audiobook/5Y6hOQqRHU1zSc4a2vid
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/mastering-the-emotional-storm
-`
+```
 
 ---
 
@@ -218,7 +218,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THE PROCRASTINATION LOOP by Tarun Mankar
 Breaking the Cycle of Delay, Self-Sabotage, and the Fear Hidden Underneath
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/the-procrastination-loop-audiobook/J6A32ugNYybFvpQ6Yn4e
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0H2SLPQG9
@@ -226,12 +229,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=ghknEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/the-procrastination-loop-audiobook/J6A32ugNYybFvpQ6Yn4e
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/the-procrastination-loop
-`
+```
 
 ---
 
@@ -247,7 +247,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THAWING THE FREEZE by Tarun Mankar
 A Somatic Guide to Breaking Functional Freeze, Emotional Numbness, and Living in Low-Power Mode
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/thawing-the-freeze-audiobook/Q4N4nQufjtoEZGY8lokC
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HR54Z9KN
@@ -255,12 +258,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=15UqEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/thawing-the-freeze-audiobook/Q4N4nQufjtoEZGY8lokC
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/thawing-the-freeze
-`
+```
 
 ---
 
@@ -276,7 +276,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THE INABILITY TO REST by Tarun Mankar
 A Somatic Guide to Calming the Panic of Doing Nothing, Chronic Busyness, and Downtime Anxiety
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/the-inability-to-rest-audiobook/qBubDX1BrUqKzykGhR48
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HRG83BQZ
@@ -284,12 +287,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details?id=Ig0sEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/the-inability-to-rest-audiobook/qBubDX1BrUqKzykGhR48
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/the-inability-to-rest
-`
+```
 
 ---
 
@@ -305,7 +305,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THE MIDNIGHT NERVOUS SYSTEM by Tarun Mankar
 A Somatic Guide to Calming Midnight Panic, Sleep Dread, and the Overactive Night Mind
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/the-midnight-nervous-system-audiobook/6yrBCzAWhxVJRY05oWn5
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HPSJ7DSR
@@ -313,12 +316,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Midnight_Nervous_System?id=UdsuEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/the-midnight-nervous-system-audiobook/6yrBCzAWhxVJRY05oWn5
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/the-midnight-nervous-system
-`
+```
 
 ---
 
@@ -334,7 +334,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THE SHAME COLLAPSE by Tarun Mankar
 A Somatic Guide to Releasing Chronic Unworthiness, Dissolving the Not Enough Voice, and Reclaiming Your Right to Take Up Space
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/the-shame-collapse-audiobook/xVjNhuNLLotGmkw8ZqFl
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HSFJ7511
@@ -342,12 +345,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Shame_Collapse?id=_kExEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/the-shame-collapse-audiobook/xVjNhuNLLotGmkw8ZqFl
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/the-shame-collapse
-`
+```
 
 ---
 
@@ -363,7 +363,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THE PHANTOM ALARM by Tarun Mankar
 A Somatic Guide to Calming Health Anxiety, Ending Body Hypervigilance, and Trusting Your Physical Health
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/the-phantom-alarm-audiobook/k6Ou7tzSkcXbcz8Tvlfq
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HSPZ3FKJ
@@ -371,12 +374,9 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Phantom_Alarm?id=RT8yEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/the-phantom-alarm-audiobook/k6Ou7tzSkcXbcz8Tvlfq
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/the-phantom-alarm
-`
+```
 
 ---
 
@@ -392,7 +392,10 @@ This isn't a mindset problem. It's a nervous system pattern—and affirmations a
 📖 THE SOCIAL HANGOVER by Tarun Mankar
 A Somatic Guide to Calming Post-Event Rumination, Ending the Replay Loop, and Reclaiming Your Social Battery
 
-Available in eBook, Paperback & Audiobook:
+Available in Audiobook, eBook & Paperback:
+
+🎧 ElevenReader Audiobook:
+👉 https://elevenreader.io/audiobooks/the-social-hangover-audiobook/Isl2ldQ1r3KtFN6hTTpu
 
 ⚡ Amazon Kindle / Paperback:
 👉 https://www.amazon.com/dp/B0HMLNHSH9
@@ -400,11 +403,8 @@ Available in eBook, Paperback & Audiobook:
 📚 Google Play Books:
 👉 https://play.google.com/store/books/details/Tarun_Mankar_The_Social_Hangover?id=T7EzEgAAQBAJ
 
-🎧 ElevenReader Audiobook:
-👉 https://elevenreader.io/audiobooks/the-social-hangover-audiobook/Isl2ldQ1r3KtFN6hTTpu
-
 🌐 Official Book Page (All Formats):
 👉 https://www.somatic-library.com/books/the-social-hangover
-`
+```
 
 ---
