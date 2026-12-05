@@ -1200,15 +1200,57 @@ function initNavScroll() {
   });
 }
 
-/* ── STATS ── */
+/* ── STATS (Auto-synced from allBooks) ── */
 function updateStats(stats) {
-  if (stats) {
-    const booksEl = document.getElementById('stat-books');
-    if (booksEl) booksEl.textContent = allBooks.length + '+';
-    const audioEl = document.getElementById('stat-audio');
-    if (audioEl) audioEl.textContent = stats.audiobooks;
-  }
+  if (!allBooks || !allBooks.length) return;
+  const total = allBooks.length;
+  const audioCount = allBooks.filter(b => b.links && (b.links.google_audio || b.links.elevenreader)).length;
+
+  const booksEl = document.getElementById('stat-books');
+  if (booksEl) booksEl.textContent = String(total);
+  const audioEl = document.getElementById('stat-audio');
+  if (audioEl) audioEl.textContent = String(audioCount);
+
+  const navLink = document.getElementById('nav-books-link');
+  if (navLink) navLink.textContent = `Catalog (${total})`;
+  const heroBrowse = document.getElementById('hero-browse-btn');
+  if (heroBrowse) heroBrowse.innerHTML = `<span class="btn-icon">📖</span> Browse All ${total} Titles`;
+  const aboutBtn = document.getElementById('about-back-catalog-btn');
+  if (aboutBtn) aboutBtn.innerHTML = `<span class="btn-icon">📖</span> Explore All ${total} Books in Library`;
+
+  const counts = {};
+  allBooks.forEach(b => { counts[b.category] = (counts[b.category] || 0) + 1; });
+  const filterLabels = {
+    'all': `All Titles (${total})`,
+    'anxiety': `Anxiety & Attachment (${counts.anxiety || 0})`,
+    'burnout': `Burnout & Energy (${counts.burnout || 0})`,
+    'emotional': `Emotional Regulation (${counts.emotional || 0})`,
+    'focus': `Dopamine & Focus (${counts.focus || 0})`,
+    'money': `Money & Scarcity (${counts.money || 0})`
+  };
+  Object.keys(filterLabels).forEach(key => {
+    const btn = document.getElementById(`filter-${key}`);
+    if (btn) btn.textContent = filterLabels[key];
+  });
 }
+
+/* ── ARTICLES HUB FILTERING ── */
+function filterArticles(category) {
+  document.querySelectorAll('#article-filter-tabs .filter-btn').forEach(btn => {
+    const active = btn.getAttribute('data-filter') === category;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-selected', String(active));
+  });
+  let visible = 0;
+  document.querySelectorAll('.articles-grid .article-card').forEach(card => {
+    const match = category === 'all' || card.getAttribute('data-category') === category;
+    card.style.display = match ? '' : 'none';
+    if (match) visible++;
+  });
+  const countEl = document.getElementById('articles-visible-count');
+  if (countEl) countEl.textContent = `Showing ${visible} ${visible === 1 ? 'article' : 'articles'}`;
+}
+window.filterArticles = filterArticles;
 
 /* ── MOBILE NAV DRAWER ── */
 function initMobileNav() {
@@ -1337,16 +1379,24 @@ function getBookSlug(book) {
 }
 
 function initBookHashRouting() {
-  const slugMap = {
-    '1': 1, 'book-1': 1, 'stop-spiraling': 1,
-    '2': 2, 'book-2': 2, 'somatic-pacing': 2,
-    '3': 3, 'book-3': 3, 'scarcity-mindset': 3, 'healing-the-scarcity-mindset': 3,
-    '4': 4, 'book-4': 4, 'dopamine-reset': 4, 'dopamine-reset-and-deep-focus': 4,
-    '5': 5, 'book-5': 5, 'courage-to-disappoint': 5, 'the-courage-to-disappoint': 5,
-    '6': 6, 'book-6': 6, 'wired-for-security': 6,
-    '7': 7, 'book-7': 7, 'mastering-the-emotional-storm': 7, 'emotional-storm': 7,
-    '8': 8, 'book-8': 8, 'the-procrastination-loop': 8, 'procrastination-loop': 8
+  const legacyAliases = {
+    'scarcity-mindset': 3,
+    'dopamine-reset': 4,
+    'courage-to-disappoint': 5,
+    'emotional-storm': 7,
+    'procrastination-loop': 8
   };
+
+  function resolveBookIdFromHash(raw) {
+    if (!raw) return null;
+    if (legacyAliases[raw]) return legacyAliases[raw];
+    const source = (allBooks && allBooks.length) ? allBooks : INLINE_DATA.books;
+    const match = source.find(b => {
+      const slug = b.slug || getBookSlug(b);
+      return raw === String(b.id) || raw === `book-${b.id}` || raw === slug;
+    });
+    return match ? match.id : null;
+  }
 
   function checkHash(isInitial = false) {
     const raw = window.location.hash.toLowerCase().replace('#', '').trim();
@@ -1363,7 +1413,7 @@ function initBookHashRouting() {
       return;
     }
     
-    const bookId = slugMap[raw];
+    const bookId = resolveBookIdFromHash(raw);
     if (bookId) {
       // If landing directly on book hash (e.g. from an ad or shared link):
       // Prepare history stack so that pressing browser Back button returns to the home page instead of exiting the site!
@@ -1405,8 +1455,9 @@ function initBookHashRouting() {
         openModal(e.state.modalBookId, false);
       } else {
         const raw = window.location.hash.toLowerCase().replace('#', '').trim();
-        if (slugMap[raw]) {
-          openModal(slugMap[raw], false);
+        const bookId = resolveBookIdFromHash(raw);
+        if (bookId) {
+          openModal(bookId, false);
         }
       }
     }

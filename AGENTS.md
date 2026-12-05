@@ -207,12 +207,14 @@ Invoke-WebRequest -Uri "https://play.google.com/books/publisher/content/images/f
 
 **Step 2: Update Data Sources (Dual Data Source Pattern)**
 - Only add a book to `"books"` when it is **live on ALL platforms** (Amazon Kindle, Paperback, Google Play eBook & Audio, ElevenReader).
-- Append new book object (with `"slug"`) to `books_data.json` (`"books"` array) and `INLINE_DATA.books` in `app.js`.
+- Append new book object (with `"slug"`) to `books_data.json` (`"books"` array). Running `python tools/build.py` automatically syncs `author.stats`, `INLINE_DATA` in `app.js`, and all static counts (`Catalog (N)`, hero CTA, filter tabs, stats bar) across every page.
 - Add the static `.book-card` to `index.html` `#books-grid` (linking title & `Full Protocols →` to `/books/{slug}`).
 - Ensure Amazon links are strictly official direct URLs: `https://www.amazon.com/dp/{ASIN}` (NEVER use mybook.to or shorteners).
 
-**Step 3: Create Dedicated Book Sales Page (`books/{slug}.html`)**
-- Create `books/{slug}.html` matching the existing 14 book pages:
+**Step 3: Create Dedicated Book Sales Page (`books/{slug}.html`) — via JSON generator & QA**
+- Add the new book's page-only copy to `books_content.json` under its slug (`seo_keywords`, `protocols_intro`, `protocols[]`, `faqs[]`, `related[]`), then run `python tools/build.py` (use `--check` for a dry run, or `python tools/qa.py` for QA only). It auto-syncs `INLINE_DATA` & all book counts everywhere, regenerates every `books/{slug}.html` from `books_data.json` + `books_content.json` + `tools/templates/book.html`, rebuilds `sitemap.xml`, and runs all 10 automated QA checks. `tools/` and `books_content.json` are dev-only (ignored by Firebase deploy); the output stays plain static HTML — no npm, no framework, URLs unchanged.
+- Never hand-edit `books/{slug}.html` for shared sections; edit the JSON or the template and rebuild.
+- Each generated page contains:
   - Clean extensionless canonical (`https://www.somatic-library.com/books/{slug}`) + apex-to-www redirect.
   - JSON-LD `Book` + `Offer` (`$4.99` Kindle, `$11.99` Paperback) + `BreadcrumbList`.
   - **40% OFF Countdown Timer** + strikethrough anchor prices (`$8.30 → $4.99` / `$19.99 → $11.99` USD; `₹800 → ₹480` / `₹2,500 → ₹1,500` INR via India geo-script).
@@ -228,10 +230,9 @@ Invoke-WebRequest -Uri "https://play.google.com/books/publisher/content/images/f
 **Step 5: Create Compressed 16:9 Featured Image**
 - Save lightweight WebP (< 80 KB) + JPG fallback to `assets/articles/{img_slug}.webp` and `.jpg`.
 
-**Step 6: Integrate into Article Hub, Filter Tabs & Sitemap**
-- Add article card to `articles.html` inside `.articles-grid`.
-- Update category counts in `index.html` `#filter-tabs` and `Catalog (N)` across navbars.
-- Add clean extensionless `/books/{slug}` and `/articles/{article-slug}` URLs to `sitemap.xml`.
+**Step 6: Integrate into Article Hub, Filter Tabs & QA Verification**
+- Add article card with `data-category="..."` to `articles.html` inside `.articles-grid`, and update the matching category pill count in `#article-filter-tabs`.
+- Run `python tools/build.py` (auto-syncs `Catalog (N)`, filter tabs, stats, `INLINE_DATA`, book pages, `sitemap.xml`, and runs `tools/qa.py` end-to-end). Fix any reported QA failure before previewing.
 
 **Step 7: Localhost Verify First (NEVER Commit/Push/Deploy Unverified)**
 - Preview on `http://localhost:5000/` (`firebase serve --only hosting --port 5000`) and wait for user approval before running:

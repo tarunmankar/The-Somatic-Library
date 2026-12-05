@@ -26,7 +26,12 @@
       "README.md",
       "AGENTS.md",
       "docs/**",
-      "covers_original_backup/**"
+      "tools/**",
+      "books_content.json",
+      "covers_original_backup/**",
+      "analytics/**/*.md",
+      "analytics/**/*.csv",
+      "analytics/gsc/**"
     ],
     "headers": [
       {

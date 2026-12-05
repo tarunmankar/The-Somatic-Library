@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (GTM-5V9GMSVX) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5V9GMSVX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Instant Canonical Apex to WWW Redirect -->
@@ -91,9 +98,20 @@
       </p>
     </div>
 
+    <div class="filter-container" style="margin-bottom: 32px;">
+      <div class="filter-tabs" id="article-filter-tabs" role="tablist" aria-label="Filter articles by category">
+        <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all" onclick="filterArticles('all')">All Articles (14)</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="anxiety" onclick="filterArticles('anxiety')">Anxiety &amp; Attachment (5)</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="burnout" onclick="filterArticles('burnout')">Burnout &amp; Energy (3)</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="emotional" onclick="filterArticles('emotional')">Emotional Regulation (3)</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="focus" onclick="filterArticles('focus')">Focus &amp; Dopamine (2)</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="money" onclick="filterArticles('money')">Money &amp; Scarcity (1)</button>
+      </div>
+    </div>
+
     <div class="articles-grid">
       <!-- Article 1 Card -->
-      <a href="/articles/why-your-nervous-system-spirals" class="article-card" id="article-card-1">
+      <a href="/articles/why-your-nervous-system-spirals" class="article-card" id="article-card-1" data-category="anxiety">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/anxious_attachment_spiral.webp"
                  alt="Anxious Attachment Phone Panic"
@@ -119,7 +137,7 @@
         </div>
       </a>
       <!-- Article 2 Card -->
-      <a href="/articles/why-afternoon-espresso-worsens-brain-fog" class="article-card" id="article-card-2">
+      <a href="/articles/why-afternoon-espresso-worsens-brain-fog" class="article-card" id="article-card-2" data-category="burnout">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/somatic_pacing_burnout.webp"
                  alt="Afternoon Brain Fog and Caffeine Crash"
@@ -145,7 +163,7 @@
         </div>
       </a>
       <!-- Article 3 Card -->
-      <a href="/articles/checking-bank-balance-triggers-physical-sickness" class="article-card" id="article-card-3">
+      <a href="/articles/checking-bank-balance-triggers-physical-sickness" class="article-card" id="article-card-3" data-category="money">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/scarcity_mindset_money.webp"
                  alt="Financial Anxiety and Bank Account Panic"
@@ -171,7 +189,7 @@
         </div>
       </a>
       <!-- Article 4 Card -->
-      <a href="/articles/cant-read-pages-without-checking-phone" class="article-card" id="article-card-4">
+      <a href="/articles/cant-read-pages-without-checking-phone" class="article-card" id="article-card-4" data-category="focus">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/dopamine_reset_focus.webp"
                  alt="Digital Dopamine Reset and Deep Focus"
@@ -197,7 +215,7 @@
         </div>
       </a>
       <!-- Article 5 Card -->
-      <a href="/articles/why-saying-no-feels-like-danger-fawn-response" class="article-card" id="article-card-5">
+      <a href="/articles/why-saying-no-feels-like-danger-fawn-response" class="article-card" id="article-card-5" data-category="anxiety">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/courage_to_disappoint_fawn.webp"
                  alt="Breaking People Pleasing and Fawn Response"
@@ -223,7 +241,7 @@
         </div>
       </a>
       <!-- Article 6 Card -->
-      <a href="/articles/shift-in-tone-stomach-drops-hypervigilance" class="article-card" id="article-card-6">
+      <a href="/articles/shift-in-tone-stomach-drops-hypervigilance" class="article-card" id="article-card-6" data-category="anxiety">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/wired_for_security_intimacy.webp"
                  alt="Relationship Hypervigilance and Earned Secure Attachment"
@@ -249,7 +267,7 @@
         </div>
       </a>
       <!-- Article 7 Card -->
-      <a href="/articles/why-minor-annoyances-trigger-rage-emotional-flooding" class="article-card" id="article-card-7">
+      <a href="/articles/why-minor-annoyances-trigger-rage-emotional-flooding" class="article-card" id="article-card-7" data-category="emotional">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/emotional_flooding_rage.webp"
                  alt="Emotional Flooding and Amygdala Hijack Somatic Regulation"
@@ -275,7 +293,7 @@
         </div>
       </a>
       <!-- Article 8 Card -->
-      <a href="/articles/why-you-keep-delaying-the-procrastination-freeze" class="article-card" id="article-card-8">
+      <a href="/articles/why-you-keep-delaying-the-procrastination-freeze" class="article-card" id="article-card-8" data-category="focus">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/procrastination_freeze_delay.webp"
                  alt="The Neurobiology of Procrastination and Somatic Freeze"
@@ -300,20 +318,9 @@
           </div>
         </div>
       </a>
-    </div>
-
-    <!-- Bottom Storefront Callout -->
-    <div style="margin-top: 72px; padding: 40px; background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border); border-radius: 24px; text-align: center;">
-      <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--text-bright); margin-bottom: 12px;">Looking for Full Daily Toolkits?</h3>
-      <p style="color: var(--text-mid); max-width: 600px; margin: 0 auto 28px; font-size: 1.05rem;">
-        Explore all 8 published body-first books in The Somatic Library covering anxious attachment, burnout, emotional storms, procrastination, and deep focus.
-      </p>
-      <a href="/#books" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
-        <span class="btn-icon">📚</span> Explore Complete Book Catalog ↗
-      </a>
 
       <!-- Article 9 Card -->
-      <a href="/articles/why-you-feel-numb-functional-freeze" class="article-card" id="article-card-9">
+      <a href="/articles/why-you-feel-numb-functional-freeze" class="article-card" id="article-card-9" data-category="burnout">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/thawing_functional_freeze.webp" alt="A frosted glass silhouette gradually warming with golden light representing thawing from functional freeze" class="article-card-thumb" loading="lazy" />
         </div>
@@ -332,7 +339,7 @@
         </div>
       </a>
       <!-- Article 10 Card -->
-      <a href="/articles/why-sitting-still-feels-like-panic-rest-guilt" class="article-card" id="article-card-10">
+      <a href="/articles/why-sitting-still-feels-like-panic-rest-guilt" class="article-card" id="article-card-10" data-category="burnout">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/inability_to_rest_guilt.webp" alt="A quiet armchair beside sunlit curtains where a restless nervous system learns to settle" class="article-card-thumb" loading="lazy" />
         </div>
@@ -351,7 +358,7 @@
         </div>
       </a>
       <!-- Article 11 Card -->
-      <a href="/articles/why-you-wake-up-at-3am-with-racing-heart" class="article-card" id="article-card-11">
+      <a href="/articles/why-you-wake-up-at-3am-with-racing-heart" class="article-card" id="article-card-11" data-category="anxiety">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/midnight_nervous_system_3am.webp" alt="A quiet moonlit bedroom window showing calm night air and nervous system restoration" class="article-card-thumb" loading="lazy" />
         </div>
@@ -370,7 +377,7 @@
         </div>
       </a>
       <!-- Article 12 Card -->
-      <a href="/articles/why-small-mistakes-trigger-shame-collapse" class="article-card" id="article-card-12">
+      <a href="/articles/why-small-mistakes-trigger-shame-collapse" class="article-card" id="article-card-12" data-category="emotional">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/shame_collapse_worthlessness.webp" alt="Golden light mending fractured dark ceramic representing recovery from somatic shame collapse" class="article-card-thumb" loading="lazy" />
         </div>
@@ -389,7 +396,7 @@
         </div>
       </a>
       <!-- Article 13 Card -->
-      <a href="/articles/why-body-aches-trigger-health-anxiety" class="article-card" id="article-card-13">
+      <a href="/articles/why-body-aches-trigger-health-anxiety" class="article-card" id="article-card-13" data-category="anxiety">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/phantom_alarm_health_anxiety.webp" alt="A luminous human silhouette calming internal amber alert signals into steady peaceful breath" class="article-card-thumb" loading="lazy" />
         </div>
@@ -408,7 +415,7 @@
         </div>
       </a>
       <!-- Article 14 Card -->
-      <a href="/articles/why-socializing-drains-you-replay-loop" class="article-card" id="article-card-14">
+      <a href="/articles/why-socializing-drains-you-replay-loop" class="article-card" id="article-card-14" data-category="emotional">
         <div class="article-card-thumb-wrap">
           <img src="assets/articles/social_hangover_rumination.webp" alt="A tranquil twilight room with warm lantern light symbolizing recovery from social exhaustion" class="article-card-thumb" loading="lazy" />
         </div>
@@ -425,6 +432,17 @@
             <span>→</span>
           </div>
         </div>
+      </a>
+    </div>
+
+    <!-- Bottom Storefront Callout -->
+    <div style="margin-top: 72px; padding: 40px; background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border); border-radius: 24px; text-align: center;">
+      <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--text-bright); margin-bottom: 12px;">Looking for Full Daily Toolkits?</h3>
+      <p style="color: var(--text-mid); max-width: 600px; margin: 0 auto 28px; font-size: 1.05rem;">
+        Explore all 14 published body-first books in The Somatic Library covering anxious attachment, burnout, emotional storms, procrastination, and deep focus.
+      </p>
+      <a href="/#books" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+        <span class="btn-icon">📚</span> Explore Complete Book Catalog ↗
       </a>
     </div>
   </main>
@@ -450,5 +468,6 @@
   </footer>
 
   <script src="app.js"></script>
+  <script src="/analytics/track.js" defer></script>
 </body>
 </html>
