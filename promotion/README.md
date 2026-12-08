@@ -8,6 +8,7 @@ Everything related to marketing, social growth, paid ads, and search strategy li
 
 | Folder | What It Contains | Purpose |
 |---|---|---|
+| [`ads/`](./ads/) | Meta/FB Ads Complete Setup Guide + All 17 Books 15-Sec AI Video Ad Prompts | Launch 15s AI cover-to-video FB/IG ads safely without account bans |
 | [`master-plan/`](./master-plan/) | `00` to `09` strategic promotion playbooks | Positioning, offer ladder, ad math, quiz funnel & UTM tracking |
 | [`seo-strategy/`](./seo-strategy/) | `GOOGLE_DISCOVER_HUMAN_WRITING_BLUEPRINT.md` | Long-tail human search & Google Discover writing framework |
 | [`social/`](./social/) | Instagram, Facebook & WhatsApp content guides | Bio setup, Reels prompts, carousels & daily posting schedule |
