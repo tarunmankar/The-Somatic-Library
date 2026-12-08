@@ -17,7 +17,10 @@
       { "source": "/the-midnight-nervous-system", "destination": "/books/the-midnight-nervous-system", "type": 301 },
       { "source": "/the-shame-collapse", "destination": "/books/the-shame-collapse", "type": 301 },
       { "source": "/the-phantom-alarm", "destination": "/books/the-phantom-alarm", "type": 301 },
-      { "source": "/the-social-hangover", "destination": "/books/the-social-hangover", "type": 301 }
+      { "source": "/the-social-hangover", "destination": "/books/the-social-hangover", "type": 301 },
+      { "source": "/the-braced-body", "destination": "/books/the-braced-body", "type": 301 },
+      { "source": "/the-imposter-alarm", "destination": "/books/the-imposter-alarm", "type": 301 },
+      { "source": "/the-calm-alarm", "destination": "/books/the-calm-alarm", "type": 301 }
     ],
     "ignore": [
       "firebase.json",
@@ -32,7 +35,12 @@
       "assets/all_covers/**",
       "analytics/**/*.md",
       "analytics/**/*.csv",
-      "analytics/gsc/**"
+      "analytics/**/*.py",
+      "analytics/**/*.json",
+      "analytics/credentials/**",
+      "analytics/gsc/**",
+      "analytics/ga4/**",
+      "analytics/reports/**"
     ],
     "headers": [
       {

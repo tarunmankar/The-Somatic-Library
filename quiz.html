@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (GTM-5V9GMSVX) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5V9GMSVX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    if (window.location.hostname === 'somatic-library.com') {
+      window.location.replace('https://www.somatic-library.com' + window.location.pathname + window.location.search + window.location.hash);
+    }
+  </script>
+  <title>30-Second Body-Signal Book Finder Quiz — The Somatic Library</title>
+  <meta name="description" content="Not sure which somatic psychology book to start with? Answer 3 quick questions about what your body feels right now and get matched to your exact body-first guide." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.somatic-library.com/quiz" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.somatic-library.com/quiz" />
+  <meta property="og:title" content="30-Second Body-Signal Book Finder — The Somatic Library" />
+  <meta property="og:description" content="Tap what your body is struggling with right now to get matched to your exact somatic reset guide." />
+  <meta property="og:image" content="https://www.somatic-library.com/covers/stop_spiraling.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" />
+  <link rel="stylesheet" href="style.css?v=4.1" />
+  <style>
+    .quiz-wrap { max-width: 860px; margin: 0 auto; padding: 112px 20px 88px; }
+    .quiz-header { text-align: center; margin-bottom: 36px; }
+    .quiz-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 36px;
+      box-shadow: var(--shadow-card);
+    }
+    .quiz-progress-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; font-size: 0.82rem; color: var(--gold); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    .quiz-bar-track { height: 6px; background: rgba(255,255,255,0.06); border-radius: 99px; overflow: hidden; margin-bottom: 28px; }
+    .quiz-bar-fill { height: 100%; background: linear-gradient(90deg, #c9a227, #f0d060); width: 33%; transition: width 0.35s ease; }
+    .quiz-q { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--text-bright); line-height: 1.25; margin-bottom: 24px; }
+    .quiz-options { display: grid; gap: 12px; }
+    .quiz-opt {
+      display: flex; align-items: center; gap: 16px; width: 100%; text-align: left;
+      padding: 18px 20px; border-radius: 16px; cursor: pointer; font-family: inherit;
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border); color: var(--text-bright);
+      transition: all 0.22s ease;
+    }
+    .quiz-opt:hover { border-color: var(--gold); background: rgba(212,175,55,0.09); transform: translateY(-2px); }
+    .quiz-opt-ico { font-size: 1.45rem; flex-shrink: 0; }
+    .quiz-opt-title { font-weight: 700; font-size: 1rem; display: block; margin-bottom: 3px; }
+    .quiz-opt-sub { font-size: 0.86rem; color: var(--text-mid); display: block; }
+    .quiz-back-btn { margin-top: 20px; background: none; border: none; color: var(--text-mid); cursor: pointer; font-family: inherit; font-size: 0.88rem; }
+    .quiz-back-btn:hover { color: var(--gold-light); }
+    .quiz-result-grid { display: grid; grid-template-columns: 240px 1fr; gap: 36px; align-items: center; }
+    .quiz-result-cover { width: 100%; aspect-ratio: 4/5; object-fit: contain; filter: drop-shadow(0 22px 38px rgba(0,0,0,0.85)) drop-shadow(0 0 24px rgba(212,175,55,0.18)); }
+    .quiz-cta-stack { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+    .quiz-cta-main {
+      display: flex; align-items: center; justify-content: space-between; padding: 15px 22px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%); color: #080a10;
+      font-weight: 800; font-size: 0.98rem; text-decoration: none; transition: transform 0.2s ease;
+    }
+    .quiz-cta-main:hover { transform: translateY(-2px); }
+    .quiz-cta-sec {
+      display: flex; align-items: center; justify-content: space-between; padding: 13px 20px; border-radius: 12px;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border); color: var(--text-bright);
+      font-weight: 600; font-size: 0.92rem; text-decoration: none; transition: border-color 0.2s ease;
+    }
+    .quiz-cta-sec:hover { border-color: var(--gold); color: var(--gold-light); }
+    .quiz-runners { margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--border); }
+    .quiz-runners-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 14px; }
+    .quiz-runner-card {
+      display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 14px;
+      background: rgba(255,255,255,0.025); border: 1px solid var(--border); text-decoration: none; color: inherit;
+    }
+    .quiz-runner-card:hover { border-color: var(--gold); }
+    .quiz-runner-card img { width: 58px; height: 72px; object-fit: contain; flex-shrink: 0; }
+    @media (max-width: 720px) {
+      .quiz-card { padding: 26px 20px; }
+      .quiz-result-grid { grid-template-columns: 1fr; text-align: center; }
+      .quiz-result-cover { max-width: 210px; margin: 0 auto; }
+      .quiz-runners-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Main Navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo" aria-label="The Somatic Library Home">
+          <span class="logo-icon" aria-hidden="true">📚</span>
+          <span class="logo-text">The Somatic Library</span>
+        </a>
+        <div class="nav-links">
+          <a href="/#books" id="nav-books-link">Catalog (17)</a>
+          <a href="/quiz" class="active">Book Quiz</a>
+          <a href="/articles">Blogs</a>
+          <a href="/about">About Author</a>
+          <a href="https://www.amazon.com/stores/Tarun-Mankar/author/B0BTBLH2SN" target="_blank" rel="noopener" class="nav-cta">
+            <span>Amazon Store</span> <span class="cta-arrow">↗</span>
+          </a>
+        </div>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="quiz-wrap">
+    <div class="quiz-header">
+      <div class="section-pill">⚡ 30-SECOND BODY-SIGNAL DECODER</div>
+      <h1 class="section-title" style="font-size: clamp(2rem, 4.2vw, 3rem); margin-top: 12px;">Find Your Exact Somatic Book</h1>
+      <p class="section-sub" style="margin-top: 10px;">Tap 3 quick answers about what your nervous system feels right now — no email required.</p>
+    </div>
+
+    <div class="quiz-card" id="quiz-root" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><span class="logo-icon" aria-hidden="true">📚</span> The Somatic Library</div>
+      <p class="footer-copy">© 2026 Tarun Mankar. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/#books">Books Catalog</a>
+        <a href="/articles">Blogs</a>
+        <a href="/about">About Author</a>
+        <a href="https://instagram.com/the.somatic.library" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/the.somatic.library/" target="_blank" rel="noopener">Facebook</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=4.2"></script>
+  <script>
+    (function() {
+      var STEP1 = [
+        { key: 'anxiety', ico: '💔', title: 'Tight chest, racing heart, or waiting for bad news', sub: 'Text delays, 3 AM panic, health worries, saying No, or calm dread' },
+        { key: 'burnout', ico: '⚡', title: 'Clenched jaw, stiff body, or wired exhaustion', sub: '3 PM crash, functional freeze, guilt relaxing, or constant muscle bracing' },
+        { key: 'emotional', ico: '🌋', title: 'Overwhelming emotions, shame, or social replay', sub: 'Sudden anger spikes, feeling like a fraud at work, or replaying conversations' },
+        { key: 'focus', ico: '📱', title: 'Scattered attention, phone loop, or task paralysis', sub: 'Cannot read 3 pages without scrolling, or chronically delaying important work' },
+        { key: 'money', ico: '💸', title: 'Physical knot in stomach around money & bills', sub: 'Checking bank balance triggers dread, scarcity panic, or financial freeze' }
+      ];
+
+      var STEP2 = {
+        anxiety: [
+          { slug: 'stop-spiraling', ico: '📱', title: 'An unanswered text makes my chest burn & spiral', sub: 'Anxious attachment & phone-checking panic' },
+          { slug: 'wired-for-security', ico: '🛡️', title: 'A tiny shift in their tone makes my stomach drop', sub: 'Relationship hypervigilance & fear of abandonment' },
+          { slug: 'the-courage-to-disappoint', ico: '🤐', title: 'Saying "No" locks my throat with panic', sub: 'People-pleasing & autonomic fawn response' },
+          { slug: 'the-midnight-nervous-system', ico: '🌙', title: 'Waking up at 3 AM with a pounding heart', sub: 'Midnight cortisol spikes & sleep dread' },
+          { slug: 'the-phantom-alarm', ico: '🩺', title: 'Every small body ache triggers health panic', sub: 'Health anxiety & somatic body-checking' },
+          { slug: 'the-calm-alarm', ico: '🌅', title: 'Life is going well — and that makes me anxious', sub: 'Waiting for the other shoe to drop (anticipatory dread)' }
+        ],
+        burnout: [
+          { slug: 'somatic-pacing', ico: '☕', title: 'Exhausted at my desk yet wired & restless at night', sub: '3 PM brain fog & caffeine-driven burnout' },
+          { slug: 'thawing-the-freeze', ico: '🧊', title: 'Functioning outside, numb & low-power inside', sub: 'Dorsal vagal functional freeze' },
+          { slug: 'the-inability-to-rest', ico: '🛋️', title: 'Sitting still makes my chest tighten with guilt', sub: 'Overdrive nervous system & downtime anxiety' },
+          { slug: 'the-braced-body', ico: '🪨', title: 'Jaw clenched & shoulders tight even on the sofa', sub: 'Chronic neuromuscular armoring' }
+        ],
+        emotional: [
+          { slug: 'mastering-the-emotional-storm', ico: '🌋', title: 'Minor annoyances make my blood boil in seconds', sub: 'Amygdala hijack & explosive flooding' },
+          { slug: 'the-shame-collapse', ico: '🥀', title: 'One tiny mistake makes me feel worthless for days', sub: 'Somatic shame collapse & harsh inner critic' },
+          { slug: 'the-social-hangover', ico: '🗣️', title: 'Exhausted & replaying conversations after socializing', sub: 'Social masking crash & post-event rumination' },
+          { slug: 'the-imposter-alarm', ico: '🎤', title: 'Throat tightens before meetings — terrified of exposure', sub: 'Imposter dread & exhausting over-preparation' }
+        ],
+        focus: [
+          { slug: 'dopamine-reset-and-deep-focus', ico: '📱', title: 'Cannot read 3 pages without reaching for my phone', sub: 'Dopamine fatigue & fragmented attention' },
+          { slug: 'the-procrastination-loop', ico: '⏳', title: 'Staring at an important task feeling physically frozen', sub: 'Freeze avoidance & chronic delay cycle' }
+        ],
+        money: [
+          { slug: 'healing-the-scarcity-mindset', ico: '💸', title: 'Opening my bank app makes me feel physically sick', sub: 'Financial threat alarms & scarcity trauma' }
+        ]
+      };
+
+      var STEP3 = [
+        { key: 'kindle', ico: '📖', title: 'Read Instantly on Kindle / Google Play eBook', sub: 'Start reading in 60 seconds on your phone, tablet, or Kindle' },
+        { key: 'audio', ico: '🎧', title: 'Listen as Studio Audiobook (Free Preview)', sub: 'Calm voice narration on ElevenReader or Google Play Audio' },
+        { key: 'paperback', ico: '📦', title: 'Hold a Physical Amazon Prime Paperback', sub: 'Cream-paper print edition delivered right to your door' }
+      ];
+
+      var state = { step: 1, cat: null, slug: null, fmt: 'kindle' };
+
+      function getCatalog() {
+        return (typeof allBooks !== 'undefined' && allBooks.length) ? allBooks : (typeof INLINE_DATA !== 'undefined' ? INLINE_DATA.books : []);
+      }
+
+      function render() {
+        var root = document.getElementById('quiz-root');
+        if (!root) return;
+
+        if (state.step === 1) {
+          root.innerHTML =
+            '<div class="quiz-progress-row"><span>Step 1 of 3</span><span>Body Signal</span></div>' +
+            '<div class="quiz-bar-track"><div class="quiz-bar-fill" style="width:33%"></div></div>' +
+            '<h2 class="quiz-q">What does your body do first when stress hits?</h2>' +
+            '<div class="quiz-options">' +
+            STEP1.map(function(o) {
+              return '<button class="quiz-opt" data-cat="' + o.key + '"><span class="quiz-opt-ico">' + o.ico + '</span><span><span class="quiz-opt-title">' + o.title + '</span><span class="quiz-opt-sub">' + o.sub + '</span></span></button>';
+            }).join('') +
+            '</div>';
+          root.querySelectorAll('.quiz-opt').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              state.cat = btn.getAttribute('data-cat');
+              if (STEP2[state.cat].length === 1) {
+                state.slug = STEP2[state.cat][0].slug;
+                state.step = 3;
+              } else {
+                state.step = 2;
+              }
+              render();
+            });
+          });
+          return;
+        }
+
+        if (state.step === 2) {
+          var opts = STEP2[state.cat] || [];
+          root.innerHTML =
+            '<div class="quiz-progress-row"><span>Step 2 of 3</span><span>Exact Moment</span></div>' +
+            '<div class="quiz-bar-track"><div class="quiz-bar-fill" style="width:66%"></div></div>' +
+            '<h2 class="quiz-q">Which moment feels most painfully accurate right now?</h2>' +
+            '<div class="quiz-options">' +
+            opts.map(function(o) {
+              return '<button class="quiz-opt" data-slug="' + o.slug + '"><span class="quiz-opt-ico">' + o.ico + '</span><span><span class="quiz-opt-title">' + o.title + '</span><span class="quiz-opt-sub">' + o.sub + '</span></span></button>';
+            }).join('') +
+            '</div>' +
+            '<button class="quiz-back-btn" id="quiz-back">← Back to Step 1</button>';
+          root.querySelectorAll('.quiz-opt').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              state.slug = btn.getAttribute('data-slug');
+              state.step = 3;
+              render();
+            });
+          });
+          document.getElementById('quiz-back').addEventListener('click', function() { state.step = 1; render(); });
+          return;
+        }
+
+        if (state.step === 3) {
+          root.innerHTML =
+            '<div class="quiz-progress-row"><span>Step 3 of 3</span><span>Preferred Format</span></div>' +
+            '<div class="quiz-bar-track"><div class="quiz-bar-fill" style="width:92%"></div></div>' +
+            '<h2 class="quiz-q">How would you like to experience your matched book?</h2>' +
+            '<div class="quiz-options">' +
+            STEP3.map(function(o) {
+              return '<button class="quiz-opt" data-fmt="' + o.key + '"><span class="quiz-opt-ico">' + o.ico + '</span><span><span class="quiz-opt-title">' + o.title + '</span><span class="quiz-opt-sub">' + o.sub + '</span></span></button>';
+            }).join('') +
+            '</div>' +
+            '<button class="quiz-back-btn" id="quiz-back">← Back</button>';
+          root.querySelectorAll('.quiz-opt').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              state.fmt = btn.getAttribute('data-fmt');
+              state.step = 4;
+              if (window.dataLayer) {
+                window.dataLayer.push({ event: 'quiz_completed', matched_book: state.slug, preferred_format: state.fmt });
+              }
+              render();
+            });
+          });
+          document.getElementById('quiz-back').addEventListener('click', function() {
+            state.step = (STEP2[state.cat].length === 1) ? 1 : 2;
+            render();
+          });
+          return;
+        }
+
+        // Step 4: Result screen
+        var books = getCatalog();
+        var book = books.find(function(b) { return b.slug === state.slug; }) || books[0];
+        var runners = books.filter(function(b) { return b.category === book.category && b.slug !== book.slug; }).slice(0, 2);
+        if (runners.length < 2) {
+          runners = runners.concat(books.filter(function(b) { return b.slug !== book.slug && runners.indexOf(b) === -1; }).slice(0, 2 - runners.length));
+        }
+        var amzEbook = typeof getAmazonUrl === 'function' ? getAmazonUrl(book.links.amazon_ebook) : book.links.amazon_ebook;
+        var amzPb = typeof getAmazonUrl === 'function' ? getAmazonUrl(book.links.amazon_paperback) : book.links.amazon_paperback;
+        var ePrice = typeof getEbookPrice === 'function' ? getEbookPrice() : '$4.99';
+        var pPrice = typeof getPaperbackPrice === 'function' ? getPaperbackPrice() : '$11.99';
+
+        var ctas = {
+          kindle: { href: amzEbook, label: '📖 Buy on Amazon Kindle (' + ePrice + ')', badge: 'Instant 1-Click ↗' },
+          audio: { href: book.links.elevenreader, label: '🎧 Listen Free Preview on ElevenReader', badge: 'Stream Audio ↗' },
+          paperback: { href: amzPb, label: '📦 Order Amazon Prime Paperback (' + pPrice + ')', badge: 'Prime Delivery ↗' }
+        };
+        var primary = ctas[state.fmt] || ctas.kindle;
+        var secondaries = Object.keys(ctas).filter(function(k) { return k !== state.fmt; }).map(function(k) { return ctas[k]; });
+
+        root.innerHTML =
+          '<div class="quiz-progress-row"><span>✦ YOUR #1 SOMATIC MATCH</span><span>' + book.category_label + '</span></div>' +
+          '<div class="quiz-bar-track"><div class="quiz-bar-fill" style="width:100%"></div></div>' +
+          '<div class="quiz-result-grid">' +
+            '<img src="' + (book.cover_3d || book.cover) + '" alt="' + book.title + ' 3D Book Cover" class="quiz-result-cover" />' +
+            '<div>' +
+              '<h2 style="font-family:\'Playfair Display\',serif;font-size:2rem;color:var(--text-bright);margin-bottom:6px;">' + book.title + '</h2>' +
+              '<p style="color:var(--gold-light);font-size:0.95rem;margin-bottom:14px;">' + book.subtitle + '</p>' +
+              '<p style="color:var(--text-mid);font-size:0.95rem;line-height:1.65;margin-bottom:8px;">"' + book.hook + '" — ' + book.description + '</p>' +
+              '<div class="quiz-cta-stack">' +
+                '<a href="' + primary.href + '" target="_blank" rel="noopener" class="quiz-cta-main"><span>' + primary.label + '</span><span>' + primary.badge + '</span></a>' +
+                secondaries.map(function(s) {
+                  return '<a href="' + s.href + '" target="_blank" rel="noopener" class="quiz-cta-sec"><span>' + s.label + '</span><span>' + s.badge + '</span></a>';
+                }).join('') +
+                '<a href="/books/' + book.slug + '" class="quiz-cta-sec"><span>📖 Read Full Protocols, FAQs &amp; Google Play Links</span><span>View Page →</span></a>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="quiz-runners">' +
+            '<p style="font-size:0.84rem;color:var(--gold);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;">Also Pairs Well With Your Nervous System:</p>' +
+            '<div class="quiz-runners-grid">' +
+              runners.map(function(r) {
+                return '<a href="/books/' + r.slug + '" class="quiz-runner-card"><img src="' + (r.cover_3d || r.cover) + '" alt="' + r.title + '" /><div><strong style="color:var(--text-bright);display:block;margin-bottom:3px;">' + r.title + '</strong><span style="font-size:0.82rem;color:var(--text-mid);">' + r.hook + '</span></div></a>';
+              }).join('') +
+            '</div>' +
+            '<button class="quiz-back-btn" id="quiz-restart">↺ Retake Quiz</button>' +
+          '</div>';
+        document.getElementById('quiz-restart').addEventListener('click', function() {
+          state = { step: 1, cat: null, slug: null, fmt: 'kindle' };
+          render();
+        });
+      }
+
+      document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(render, 60);
+      });
+    })();
+  </script>
+  <script src="/analytics/track.js" defer></script>
+</body>
+</html>

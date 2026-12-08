@@ -83,6 +83,9 @@ def render_schema(b, c):
                     "sameAs": [
                         "https://www.amazon.com/stores/Tarun-Mankar/author/B0BTBLH2SN",
                         "https://play.google.com/store/search?q=Tarun+Mankar&c=books",
+                        "https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un",
+                        "https://instagram.com/the.somatic.library",
+                        "https://www.facebook.com/the.somatic.library/",
                     ],
                 },
                 "publisher": {"@type": "Organization", "name": "The Somatic Library"},
@@ -152,20 +155,20 @@ def render_cta(b, c):
     L = b["links"]
     return (
         f'        <div class="offer-timer-bar" id="offer-timer-bar">\n'
-        f'          <span class="offer-badge">🔥 LIMITED-TIME OFFER: 40% OFF</span>\n'
-        f'          <span class="offer-countdown">Ends in <strong id="offer-countdown-time">02:47:19</strong></span>\n'
+        f'          <span class="offer-badge">✦ OFFICIAL EDITION · INSTANT GLOBAL ACCESS</span>\n'
+        f'          <span class="offer-countdown">Kindle · Paperback · Studio Audio</span>\n'
         f'        </div>\n'
         f'        <div class="cta-button-group">\n'
         f'          <a href="{strip_ref(L["amazon_ebook"])}" target="_blank" rel="noopener" class="btn-buy-kindle">\n'
-        f'            <span>📖 Buy Amazon Kindle eBook · <del class="price-cut">$8.30</del> $4.99</span>\n'
+        f'            <span>📖 Buy Amazon Kindle eBook · $4.99</span>\n'
         f'            <span>Instant 1-Click Buy ↗</span>\n'
         f'          </a>\n'
         f'          <a href="{strip_ref(L["amazon_paperback"])}" target="_blank" rel="noopener" class="btn-buy-paperback">\n'
-        f'            <span>📦 Order Amazon Prime Paperback · <del class="price-cut">$19.99</del> $11.99</span>\n'
-        f'            <span>1-2 Day Prime Shipping ↗</span>\n'
+        f'            <span>📦 Order Amazon Prime Paperback · $11.99</span>\n'
+        f'            <span>Prime Delivery ↗</span>\n'
         f'          </a>\n'
         f'          <a href="{L["google_ebook"]}" target="_blank" rel="noopener" class="btn-google-play">\n'
-        f'            <span>📱 Google Play Books · <del class="price-cut">$8.30</del> $4.99</span>\n'
+        f'            <span>📱 Google Play Books · $4.99</span>\n'
         f'            <span>Read Now ↗</span>\n'
         f'          </a>\n'
         f'          <a href="{L["google_audio"]}" target="_blank" rel="noopener" class="btn-google-play">\n'
@@ -173,7 +176,7 @@ def render_cta(b, c):
         f'            <span>Listen Now ↗</span>\n'
         f'          </a>\n'
         f'          <a href="{L["elevenreader"]}" target="_blank" rel="noopener" class="btn-audiobook">\n'
-        f'            🎧 Listen to Audiobook Edition Preview\n'
+        f'            🎧 Listen Free Preview on ElevenReader Audio ↗\n'
         f'          </a>\n'
         f'        </div>'
     )
@@ -310,20 +313,26 @@ def sync_inline_data_and_counts(bd):
         open("articles.html", "w", encoding="utf-8", newline="\n").write(art_new)
         print("synced articles.html counts")
 
-    for ap in sorted(glob.glob("articles/*.html")):
-        t = open(ap, encoding="utf-8").read()
+    for extra_page in ["quiz.html", "contact.html", "privacy.html", "terms.html"] + sorted(glob.glob("articles/*.html")):
+        if not os.path.exists(extra_page):
+            continue
+        t = open(extra_page, encoding="utf-8").read()
         t_new = re.sub(r'(>Catalog\s*\()\d+(\)<)', rf'\g<1>{n_books}\2', t)
         if t_new != t:
-            open(ap, "w", encoding="utf-8", newline="\n").write(t_new)
-            print(f"synced {ap} nav count")
+            open(extra_page, "w", encoding="utf-8", newline="\n").write(t_new)
+            print(f"synced {extra_page} nav count")
 
 def norm(s):
     return [ln.rstrip() for ln in s.replace("\r\n", "\n").split("\n") if ln.strip()]
 
 def build_sitemap(books):
     urls = [(f"{SITE}/", "weekly", "1.0", "index.html"),
+            (f"{SITE}/quiz", "monthly", "0.9", "quiz.html"),
             (f"{SITE}/articles", "weekly", "0.9", "articles.html"),
-            (f"{SITE}/about", "monthly", "0.8", "about.html")]
+            (f"{SITE}/about", "monthly", "0.8", "about.html"),
+            (f"{SITE}/contact", "yearly", "0.5", "contact.html"),
+            (f"{SITE}/privacy", "yearly", "0.4", "privacy.html"),
+            (f"{SITE}/terms", "yearly", "0.4", "terms.html")]
     for p in sorted(glob.glob("articles/*.html")):
         urls.append((f"{SITE}/articles/{os.path.basename(p)[:-5]}", "monthly", "0.85", p))
     for b in books:

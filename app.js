@@ -21,14 +21,16 @@ const INLINE_DATA = {
         "photo": "assets/tarun_mankar.jpg",
         "bio": "For years, I dealt with everyday stress, constant overthinking, and mental exhaustion. That led me to deeply research behavioral neuroscience and somatic psychology. I created The Somatic Library to share practical, fluff-free guides and 60-second body resets that quiet racing thoughts and bring genuine balance to everyday life.",
         "stats": {
-            "books": "14 Books",
-            "audiobooks": "14 Audiobooks",
+            "books": "17 Books",
+            "audiobooks": "17 Audiobooks",
             "platforms": "3"
         },
         "profiles": {
             "amazon": "https://www.amazon.com/stores/Tarun-Mankar/author/B0BTBLH2SN",
             "google_play": "https://play.google.com/store/search?q=Tarun+Mankar&c=books",
-            "elevenreader": "https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un"
+            "elevenreader": "https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un",
+            "instagram": "https://instagram.com/the.somatic.library",
+            "facebook": "https://www.facebook.com/the.somatic.library/"
         }
     },
     "books": [
@@ -492,9 +494,7 @@ const INLINE_DATA = {
             "reviews_count": 189,
             "slug": "the-social-hangover",
             "cover_3d": "covers/3d/social_hangover.webp"
-        }
-    ],
-    "upcoming_books": [
+        },
         {
             "id": 15,
             "title": "The Braced Body",
@@ -516,11 +516,16 @@ const INLINE_DATA = {
                 "stiffness"
             ],
             "links": {
+                "amazon_ebook": "https://www.amazon.com/dp/B0HHJRGK3V",
+                "amazon_paperback": "https://www.amazon.com/dp/B0HTBZTFTT",
+                "google_ebook": "https://play.google.com/store/books/details/Tarun_Mankar_The_Braced_Body?id=Nnw1EgAAQBAJ",
+                "google_audio": "https://play.google.com/store/audiobooks/details/Tarun_Mankar_The_Braced_Body?id=AQAAAEAmbiwuGM",
                 "elevenreader": "https://elevenreader.io/audiobooks/the-braced-body-audiobook/JmIsSXo9af01O77XRBG8"
             },
             "rating": 4.8,
             "reviews_count": 115,
-            "slug": "the-braced-body"
+            "slug": "the-braced-body",
+            "cover_3d": "covers/3d/braced_body.webp"
         },
         {
             "id": 16,
@@ -542,11 +547,16 @@ const INLINE_DATA = {
                 "fear of exposure"
             ],
             "links": {
+                "amazon_ebook": "https://www.amazon.com/dp/B0HTV5YXB7",
+                "amazon_paperback": "https://www.amazon.com/dp/B0HTV2SGY9",
+                "google_ebook": "https://play.google.com/store/books/details/Tarun_Mankar_The_Imposter_Alarm?id=Ijo4EgAAQBAJ",
+                "google_audio": "https://play.google.com/store/audiobooks/details/Tarun_Mankar_The_Imposter_Alarm?id=AQAAAEAm9RO1JM",
                 "elevenreader": "https://elevenreader.io/audiobooks/the-imposter-alarm-audiobook/jiZpOzGMWHEVK2zNC4Q1"
             },
             "rating": 4.7,
             "reviews_count": 143,
-            "slug": "the-imposter-alarm"
+            "slug": "the-imposter-alarm",
+            "cover_3d": "covers/3d/imposter_alarm.webp"
         },
         {
             "id": 17,
@@ -569,11 +579,16 @@ const INLINE_DATA = {
                 "trauma"
             ],
             "links": {
+                "amazon_ebook": "https://www.amazon.com/dp/B0HTKK45LJ",
+                "amazon_paperback": "https://www.amazon.com/dp/B0HV5NY5FG",
+                "google_ebook": "https://play.google.com/store/books/details/Tarun_Mankar_The_Calm_Alarm?id=aRs6EgAAQBAJ",
+                "google_audio": "https://play.google.com/store/audiobooks/details/Tarun_Mankar_The_Calm_Alarm?id=AQAAAEAmCyZLEM",
                 "elevenreader": "https://elevenreader.io/audiobooks/the-calm-alarm-audiobook/yUJBhW1HG0U6Jj9pLSxg"
             },
             "rating": 4.9,
             "reviews_count": 162,
-            "slug": "the-calm-alarm"
+            "slug": "the-calm-alarm",
+            "cover_3d": "covers/3d/calm_alarm.webp"
         }
     ]
 };
@@ -936,13 +951,21 @@ function applyFilters() {
       matchesFilter = book.category === activeFilter;
     }
 
-    const matchesSearch = !searchQuery || (
-      book.title.toLowerCase().includes(searchQuery) ||
-      book.hook.toLowerCase().includes(searchQuery) ||
-      book.description.toLowerCase().includes(searchQuery) ||
-      book.category_label.toLowerCase().includes(searchQuery) ||
-      book.keywords.some(kw => kw.includes(searchQuery))
-    );
+    const haystack = (
+      book.title + ' ' +
+      (book.subtitle || '') + ' ' +
+      book.hook + ' ' +
+      (book.hook_sub || '') + ' ' +
+      book.description + ' ' +
+      book.category_label + ' ' +
+      book.keywords.join(' ')
+    ).toLowerCase();
+    const compactHaystack = haystack.replace(/\s+/g, '');
+    const tokens = searchQuery.split(/\s+/).filter(Boolean);
+    const matchesSearch = !searchQuery ||
+      haystack.includes(searchQuery) ||
+      compactHaystack.includes(searchQuery.replace(/\s+/g, '')) ||
+      tokens.every(t => haystack.includes(t));
     return matchesFilter && matchesSearch;
   });
   renderBooks(filtered);

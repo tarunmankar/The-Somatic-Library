@@ -126,7 +126,8 @@ def run_qa():
     # 5 & 6 & 10. Per-page checks across all HTML files
     books_html = sorted(glob.glob("books/*.html"))
     articles_html = sorted(glob.glob("articles/*.html"))
-    all_html = ["index.html", "about.html", "articles.html"] + books_html + articles_html
+    core_pages = ["index.html", "quiz.html", "about.html", "articles.html", "contact.html", "privacy.html", "terms.html"]
+    all_html = core_pages + books_html + articles_html
     live_book_paths = {f"books/{slug}.html" for slug in seen_slugs}
 
     for p in all_html:
@@ -174,7 +175,10 @@ def run_qa():
     # 7. sitemap.xml completeness
     sm = open("sitemap.xml", encoding="utf-8").read()
     sm_urls = set(re.findall(r"<loc>([^<]+)</loc>", sm))
-    expected_urls = {f"{SITE}/", f"{SITE}/articles", f"{SITE}/about"}
+    expected_urls = {
+        f"{SITE}/", f"{SITE}/quiz", f"{SITE}/articles", f"{SITE}/about",
+        f"{SITE}/contact", f"{SITE}/privacy", f"{SITE}/terms",
+    }
     expected_urls |= {f"{SITE}/articles/{os.path.basename(p)[:-5]}" for p in articles_html}
     expected_urls |= {f"{SITE}/books/{slug}" for slug in seen_slugs}
     missing_sm = sorted(expected_urls - sm_urls)
