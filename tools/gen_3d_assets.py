@@ -15,7 +15,8 @@ import glob, html as H, os, re, textwrap
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.chdir(ROOT)
+PUBLIC = os.path.join(ROOT, "public")
+os.chdir(PUBLIC)
 
 BOOK_NUMBER_TO_KEY = {
     "01": "stop_spiraling",
@@ -55,7 +56,7 @@ def strip_emoji(s):
 def compress_3d_covers():
     out_dir = os.path.join("covers", "3d")
     os.makedirs(out_dir, exist_ok=True)
-    src_files = sorted(glob.glob(os.path.join("studio_raw", "all_covers", "3d_mockups", "*.png")))
+    src_files = sorted(glob.glob(os.path.join(ROOT, "studio_raw", "all_covers", "3d_mockups", "*.png")))
     total_src = 0
     total_out = 0
     print("=== Compressing 22 3D Mockups -> covers/3d/*.webp ===")

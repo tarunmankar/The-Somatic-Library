@@ -20,7 +20,8 @@ Usage:
 import glob, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.chdir(ROOT)
+PUBLIC = os.path.join(ROOT, "public")
+os.chdir(PUBLIC)
 SITE = "https://www.somatic-library.com"
 VALID_CATEGORIES = {"anxiety", "burnout", "emotional", "focus", "money"}
 
@@ -188,13 +189,15 @@ def run_qa():
     if extra_sm:
         fail(f"sitemap.xml has unexpected/unpublished URLs: {extra_sm}")
 
-    # 8. firebase.json redirects & raw asset/doc ignores
-    fb = json.load(open("firebase.json", encoding="utf-8"))
-    ignores = fb.get("hosting", {}).get("ignore", [])
-    for req_ign in ("studio_raw/**", "promotion/**", "tools/**", "docs/**"):
-        if req_ign not in ignores:
-            fail(f"firebase.json must ignore '{req_ign}' so internal docs/masters are not deployed")
-    redir_sources = {r.get("source") for r in fb.get("hosting", {}).get("redirects", [])}
+    # 8. firebase.json redirects & clean public root separation
+    fb = json.load(open(os.path.join(ROOT, "firebase.json"), encoding="utf-8"))
+    hosting = fb.get("hosting", {})
+    if hosting.get("public") != "public":
+        fail(f"firebase.json hosting.public should be 'public', got {hosting.get('public')!r}")
+    for forbidden_dir in ("tools", "docs", "promotion", "studio_raw"):
+        if os.path.exists(os.path.join(PUBLIC, forbidden_dir)):
+            fail(f"Internal directory '{forbidden_dir}' must NOT sit inside public/")
+    redir_sources = {r.get("source") for r in hosting.get("redirects", [])}
     missing_redir = sorted(f"/{slug}" for slug in seen_slugs if f"/{slug}" not in redir_sources)
     if missing_redir:
         fail(f"firebase.json missing 301 redirects for: {missing_redir}")

@@ -17,6 +17,7 @@ import csv, glob, json, os, re, subprocess, sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PUBLIC = os.path.join(ROOT, "public")
 os.chdir(ROOT)
 
 GSC_DIR = os.path.join("analytics", "gsc")
@@ -103,12 +104,12 @@ def analyze_ga4():
 
 def run_audit():
     today = date.today().isoformat()
-    bd = json.load(open("books_data.json", encoding="utf-8"))
+    bd = json.load(open(os.path.join(PUBLIC, "books_data.json"), encoding="utf-8"))
     books = bd["books"]
-    sm_urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
-    articles = sorted(glob.glob("articles/*.html"))
+    sm_urls = re.findall(r"<loc>([^<]+)</loc>", open(os.path.join(PUBLIC, "sitemap.xml"), encoding="utf-8").read())
+    articles = sorted(glob.glob(os.path.join(PUBLIC, "articles", "*.html")))
 
-    qa_res = subprocess.run([sys.executable, "tools/qa.py"], capture_output=True, text=True)
+    qa_res = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "qa.py")], capture_output=True, text=True)
     qa_status = "PASS (10/10 checks)" if qa_res.returncode == 0 else f"FAIL\n```\n{qa_res.stdout}\n```"
 
     gsc_queries, gsc_pages = analyze_gsc()

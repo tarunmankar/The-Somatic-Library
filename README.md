@@ -11,7 +11,7 @@
 ```
 The-Somatic-Library/
 │
-├── [LIVE WEBSITE — Firebase Hosted Public Files]
+├── public/                  ← LIVE WEBSITE (Firebase `"public": "public"` — zero extra files deployed)
 │   ├── index.html, quiz.html, articles.html, about.html, contact.html, privacy.html, terms.html
 │   ├── style.css, app.js, books_data.json, sitemap.xml, robots.txt
 │   ├── books/*.html         ← 17 auto-generated book sales pages
@@ -21,11 +21,12 @@ The-Somatic-Library/
 │   ├── assets/articles/     ← 17 editorial 3D blog banners (WebP)
 │   └── analytics/track.js   ← Public store-click & quiz event tracker
 │
-├── tools/                   ← Build, 3D WebP compressor & 10-point QA engine (Firebase ignored)
+├── tools/                   ← Build, 3D WebP compressor, books_content.json & 10-point QA engine
 ├── analytics/               ← GA4 (567495606) + Search Console API scripts & weekly reports
-├── promotion/               ← Unified growth playbooks: master-plan/, seo-strategy/, social/ (Firebase ignored)
-├── docs/                    ← Book catalog JSON & 01–17 book briefs (Firebase ignored)
-└── studio_raw/              ← Uncompressed raw studio masters & backups (Gitignored + Firebase ignored)
+├── promotion/               ← Unified growth playbooks: master-plan/, seo-strategy/, social/
+├── docs/                    ← Book catalog JSON & 01–17 book briefs
+├── studio_raw/              ← Uncompressed raw studio masters (Gitignored)
+└── 🔴_WEEKLY_AUDIT_AND_PROMPTS.txt, AGENTS.md, README.md, firebase.json
 ```
 
 ---

@@ -31,22 +31,22 @@ to understand this codebase instantly without reading every file.
 ## CODEBASE MAP (5 Clean Pillars)
 
 ```text
-1. LIVE WEBSITE (Root & Static Assets — Deployed by Firebase)
-   index.html, quiz.html, articles.html, about.html, contact.html, privacy.html, terms.html
-   style.css, app.js, books_data.json, sitemap.xml, robots.txt
-   books/*.html          ← 17 generated book pages
-   articles/*.html       ← 17 companion SEO articles
-   covers/*.jpg          ← 2D flat covers (OG/Schema & fallback)
-   covers/3d/*.webp      ← Compressed transparent 3D WebP covers (all 22 ready)
-   assets/articles/*.webp← Editorial 3D blog banners (<75 KB WebP)
-   analytics/track.js    ← Public GA4/GTM store click tracker
+1. LIVE WEBSITE (`public/` — Deployed as Firebase Web Root `/`)
+   public/index.html, quiz.html, articles.html, about.html, contact.html, privacy.html, terms.html
+   public/style.css, app.js, books_data.json, sitemap.xml, robots.txt
+   public/books/*.html          ← 17 generated book pages
+   public/articles/*.html       ← 17 companion SEO articles
+   public/covers/*.jpg          ← 2D flat covers (OG/Schema & fallback)
+   public/covers/3d/*.webp      ← Compressed transparent 3D WebP covers (all 22 ready)
+   public/assets/articles/*.webp← Editorial 3D blog banners (<75 KB WebP)
+   public/analytics/track.js    ← Public GA4/GTM store click tracker
 
-2. BUILD & QA TOOLS (Firebase ignored)
-   tools/build.py        ← Auto-syncs counts + INLINE_DATA, renders books/*.html & sitemap.xml
-   tools/qa.py           ← Automated 10-point QA check suite
-   tools/gen_3d_assets.py← Compresses studio_raw mockups -> covers/3d/*.webp & blog banners
-   tools/templates/      ← book.html shell
-   books_content.json    ← Per-book protocols, FAQs, related links
+2. BUILD & QA TOOLS (`tools/` — Not deployed)
+   tools/build.py               ← Auto-syncs counts + INLINE_DATA, renders public/books/*.html & sitemap.xml
+   tools/qa.py                  ← Automated 10-point QA check suite
+   tools/gen_3d_assets.py       ← Compresses studio_raw mockups -> public/covers/3d/*.webp & blog banners
+   tools/books_content.json     ← Per-book protocols, FAQs, related links
+   tools/templates/book.html    ← Shared book page shell
 
 3. ANALYTICS & API AUDIT HUB (track.js public; CSVs/scripts/credentials Firebase ignored; credentials gitignored)
    analytics/fetch_google_data.py  ← Pulls live GA4 (567495606) + Search Console via Service Account
@@ -228,37 +228,37 @@ When the user says "add Book 7", "nai book add karo", or provides links for upco
 **Step 1: Download High-Res Cover Image**
 ```powershell
 $headers = @{ "User-Agent" = "Mozilla/5.0" }
-Invoke-WebRequest -Uri "https://play.google.com/books/publisher/content/images/frontcover/{ID}?fife=w1200-h1800" -Headers $headers -OutFile "covers\new_book.jpg"
+Invoke-WebRequest -Uri "https://play.google.com/books/publisher/content/images/frontcover/{ID}?fife=w1200-h1800" -Headers $headers -OutFile "public\covers\new_book.jpg"
 ```
 
 **Step 2: Update Data Sources (Dual Data Source Pattern)**
 - Only add a book to `"books"` when it is **live on ALL platforms** (Amazon Kindle, Paperback, Google Play eBook & Audio, ElevenReader).
-- Append new book object (with `"slug"`) to `books_data.json` (`"books"` array). Running `python tools/build.py` automatically syncs `author.stats`, `INLINE_DATA` in `app.js`, and all static counts (`Catalog (N)`, hero CTA, filter tabs, stats bar) across every page.
-- Add the static `.book-card` to `index.html` `#books-grid` (linking title & `Full Protocols →` to `/books/{slug}`).
+- Append new book object (with `"slug"`, `"cover"`, `"cover_3d"`) to `public/books_data.json` (`"books"` array). Running `python tools/build.py` automatically syncs `author.stats`, `INLINE_DATA` in `public/app.js`, and all static counts (`Catalog (N)`, hero CTA, filter tabs, stats bar) across every page.
+- Add the static `.book-card` to `public/index.html` `#books-grid` (linking title & `Full Protocols →` to `/books/{slug}`).
 - Ensure Amazon links are strictly official direct URLs: `https://www.amazon.com/dp/{ASIN}` (NEVER use mybook.to or shorteners).
 
-**Step 3: Create Dedicated Book Sales Page (`books/{slug}.html`) — via JSON generator & QA**
-- Add the new book's page-only copy to `books_content.json` under its slug (`seo_keywords`, `protocols_intro`, `protocols[]`, `faqs[]`, `related[]`), then run `python tools/build.py` (use `--check` for a dry run, or `python tools/qa.py` for QA only). It auto-syncs `INLINE_DATA` & all book counts everywhere, regenerates every `books/{slug}.html` from `books_data.json` + `books_content.json` + `tools/templates/book.html`, rebuilds `sitemap.xml`, and runs all 10 automated QA checks. `tools/` and `books_content.json` are dev-only (ignored by Firebase deploy); the output stays plain static HTML — no npm, no framework, URLs unchanged.
-- Never hand-edit `books/{slug}.html` for shared sections; edit the JSON or the template and rebuild.
+**Step 3: Create Dedicated Book Sales Page (`public/books/{slug}.html`) — via JSON generator & QA**
+- Add the new book's page-only copy to `tools/books_content.json` under its slug (`seo_keywords`, `protocols_intro`, `protocols[]`, `faqs[]`, `related[]`), then run `python tools/build.py` (use `--check` for a dry run, or `python tools/qa.py` for QA only). It auto-syncs `INLINE_DATA` & all book counts everywhere, regenerates every `public/books/{slug}.html` from `public/books_data.json` + `tools/books_content.json` + `tools/templates/book.html`, rebuilds `public/sitemap.xml`, and runs all 10 automated QA checks.
+- Never hand-edit `public/books/{slug}.html` for shared sections; edit the JSON or the template and rebuild.
 - Each generated page contains:
   - Clean extensionless canonical (`https://www.somatic-library.com/books/{slug}`) + apex-to-www redirect.
   - JSON-LD `Book` + `Offer` (`$4.99` Kindle, `$11.99` Paperback) + `BreadcrumbList`.
-  - **40% OFF Countdown Timer** + strikethrough anchor prices (`$8.30 → $4.99` / `$19.99 → $11.99` USD; `₹800 → ₹480` / `₹2,500 → ₹1,500` INR via India geo-script).
+  - Calm official edition strip (`OFFICIAL EDITION · INSTANT GLOBAL ACCESS`), no fake countdown timer.
   - **All 5 live buy buttons** (Amazon Kindle, Paperback, Google Play Books, Google Play Audiobook, ElevenReader).
   - Core Somatic Protocols, 3 FAQs, and **Related Somatic Guides & Books** internal link mesh.
-- Add `{ "source": "/{slug}", "destination": "/books/{slug}", "type": 301 }` to `firebase.json` (never create separate root folders).
+- Add `{ "source": "/{slug}", "destination": "/books/{slug}", "type": 301 }` to `firebase.json` (never create separate folders).
 
 **Step 4: Write Companion SEO Somatic Article**
-- Create `articles/{article-slug}.html` addressing the book's core visceral emotional hook.
+- Create `public/articles/{article-slug}.html` addressing the book's core visceral emotional hook.
 - Include complete JSON-LD Schema (`BlogPosting`, `FAQPage`, `BreadcrumbList`).
 - Include the high-converting in-article book buy box (with Amazon `₹480`/`$4.99`, ElevenReader, and `/books/{slug}` link) + interactive 4-item FAQ section.
 
-**Step 5: Create Compressed 16:9 Featured Image**
-- Save lightweight WebP (< 80 KB) + JPG fallback to `assets/articles/{img_slug}.webp` and `.jpg`.
+**Step 5: Generate Compressed 16:9 3D Editorial Banner**
+- Save lightweight WebP (< 75 KB) to `public/assets/articles/{img_slug}.webp` (using `tools/gen_3d_assets.py` after adding the card to `public/articles.html`).
 
 **Step 6: Integrate into Article Hub, Filter Tabs & QA Verification**
-- Add article card with `data-category="..."` to `articles.html` inside `.articles-grid`, and update the matching category pill count in `#article-filter-tabs`.
-- Run `python tools/build.py` (auto-syncs `Catalog (N)`, filter tabs, stats, `INLINE_DATA`, book pages, `sitemap.xml`, and runs `tools/qa.py` end-to-end). Fix any reported QA failure before previewing.
+- Add article card with `data-category="..."` to `public/articles.html` inside `.articles-grid`, and update the matching category pill count in `#article-filter-tabs`.
+- Run `python tools/build.py` (auto-syncs `Catalog (N)`, filter tabs, stats, `INLINE_DATA`, book pages, `public/sitemap.xml`, and runs `tools/qa.py` end-to-end). Fix any reported QA failure before previewing.
 
 **Step 7: Localhost Verify First (NEVER Commit/Push/Deploy Unverified)**
 - Preview on `http://localhost:5000/` (`firebase serve --only hosting --port 5000`) and wait for user approval before running:

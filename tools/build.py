@@ -17,7 +17,9 @@ import difflib, glob, html as H, json, os, re, sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.chdir(ROOT)
+PUBLIC = os.path.join(ROOT, "public")
+TOOLS = os.path.join(ROOT, "tools")
+os.chdir(PUBLIC)
 SITE = "https://www.somatic-library.com"
 
 def esc(s):
@@ -352,8 +354,8 @@ def main():
     n_books = len(books)
     if not check:
         sync_inline_data_and_counts(bd)
-    content = json.load(open("books_content.json", encoding="utf-8"))
-    tpl = open("tools/templates/book.html", encoding="utf-8").read()
+    content = json.load(open(os.path.join(TOOLS, "books_content.json"), encoding="utf-8"))
+    tpl = open(os.path.join(TOOLS, "templates", "book.html"), encoding="utf-8").read()
     problems = 0
     for b in books:
         slug = b["slug"]

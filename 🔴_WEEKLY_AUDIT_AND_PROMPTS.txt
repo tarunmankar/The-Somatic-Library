@@ -1,0 +1,121 @@
+================================================================================
+🔴 THE SOMATIC LIBRARY — WEEKLY AUDIT, IMPROVEMENT & NEW BOOK PROMPTS
+================================================================================
+Website       : https://www.somatic-library.com
+Book Quiz URL : https://www.somatic-library.com/quiz
+GA4 Property  : 567495606 (Tag: GTM-5V9GMSVX + /analytics/track.js)
+Search Console: https://www.somatic-library.com/
+Service Acct  : analytics/credentials/service_account.json (Local only)
+Instagram     : https://instagram.com/the.somatic.library
+Facebook      : https://www.facebook.com/the.somatic.library/
+================================================================================
+
+
+--------------------------------------------------------------------------------
+1. HAR WEEK WEBMASTER (GSC) + ANALYTICS (GA4) AUDIT KAISE KARNA HAI
+--------------------------------------------------------------------------------
+Har Monday / Sunday ek baar API script chalake data record karo:
+
+  Command: python analytics/fetch_google_data.py
+
+Ye automatic ye kaam karta hai:
+  1. Google Analytics 4 (Property 567495606, sirf somatic-library.com) ke
+     last 28 days ke Page Views, Users, outbound_store_click aur quiz_completed
+     nikal kar analytics/ga4/ me save karta hai.
+  2. Google Search Console API se last 28 days ke Top Queries, Top Pages, Clicks,
+     Impressions, CTR%, Average Position, aur Sitemap status nikal kar
+     analytics/gsc/ me save karta hai.
+  3. Purane data ke saath naya weekly report bana deta hai:
+     analytics/reports/YYYY-MM-DD-weekly-audit.md
+
+
+--------------------------------------------------------------------------------
+2. KAISE CHECK KAREIN KI IMPROVEMENT HUA YA NAHI (5 METRICS)
+--------------------------------------------------------------------------------
+analytics/reports/ me pichhle week aur aaj ke report ko compare karo:
+
+  [1] Total Search Impressions & Clicks
+      -> Pichhle week se badhe? (Baseline 2026-12-08: 209 Impressions, 2 Clicks)
+
+  [2] Indexed Pages & 0-Impression URLs
+      -> Kitne pages ab impressions la rahe hain? (Baseline: 26/41 pages)
+      -> Jo 0 impressions par hain unka Search Console me Request Indexing karo.
+
+  [3] CTR % (Click-Through Rate)
+      -> Jin pages par 50+ impressions hain par CTR < 3% hai, unka <title> aur
+         <meta name="description"> aur sharp physical-symptom hook me badlo.
+
+  [4] Page-2 Keywords (Position 8 se 20)
+      -> Jo keywords Position 8-20 par dikhein, un article pages me targeted FAQ,
+         answer paragraph aur internal book link add karo taaki wo Page 1 aayein.
+
+  [5] Store Conversions (GA4 Events)
+      -> outbound_store_click (Amazon / ElevenReader / Google Play clicks) aur
+         quiz_completed badh rahe hain ya nahi?
+
+
+--------------------------------------------------------------------------------
+3. WEEKLY AUDIT PROMPT (HAR HAFTA YE PROMPT COPY-PASTE KARO)
+--------------------------------------------------------------------------------
+
+"python analytics/fetch_google_data.py chala kar aaj ka live GA4 (567495606) aur
+Search Console data pull karo. analytics/reports/ me pichhle hafte ki report
+se compare karke batao ki impressions, clicks, keyword positions, aur
+outbound_store_click me kya improvement hua ya kya drop hua hai.
+
+Jin pages par high impressions par low CTR (<3%) ho ya jo keywords Page-2
+(position 8-20) par hon, unke title, meta description, FAQ aur internal links
+improve karo. Har edit ke baad python tools/build.py (QA) run karo, mujhe
+summary aur localhost dikhao, aur mere 'deploy kardo' bolne ke baad hi
+commit/push/deploy + Search Console API se sitemap.xml resubmit karna."
+
+
+--------------------------------------------------------------------------------
+4. NAYI BOOK ADD KARNE KA PROMPT (BOOKS 18-22 KE LIYE COPY-PASTE KARO)
+--------------------------------------------------------------------------------
+(Note: Books 18-22 ke 3D WebP covers pehle se public/covers/3d/ me compressed ready
+hain: intimacy_armor.webp, unruly_brain.webp, good_child_trap.webp,
+nervous_stomach.webp, grief_hold.webp)
+
+Option A — Agar aap khud links check karwana chahte ho:
+"Mere teeno author profiles (Amazon B0BTBLH2SN, Google Play Books, ElevenReader)
+check karo ki nayi books (Book 18..22 me se kaunsi) teeno stores par live aa
+gayi hain. Jo books teeno platforms par live hon, unhe AGENTS.md rules follow
+karke website par add karo:
+  1. public/books_data.json + tools/books_content.json + public/index.html static card + firebase.json redirect
+  2. Har nayi book ke liye companion symptom SEO article (public/articles/*.html) + 3D blog banner (public/assets/articles/*.webp via tools/gen_3d_assets.py) + public/articles.html card & filter count
+  3. python tools/build.py run karo taaki INLINE_DATA, sabhi book counts, quiz, sitemap.xml auto-sync hon aur 10-point QA pass ho
+  4. Pehle localhost:5000 par dikhao; mere bolne ke baad hi GitHub push, Firebase deploy, aur Search Console sitemap resubmit karna."
+
+Option B — Agar aap khud links paste kar rahe ho:
+"Ye nayi book [Title] ab teeno stores par live hai:
+  Amazon eBook: [LINK]
+  Amazon Paperback: [LINK]
+  Google Play Book: [LINK]
+  Google Play Audio: [LINK]
+  ElevenReader: [LINK]
+Isko website par add karo, iska companion SEO article + 3D blog banner banao,
+python tools/build.py se sab numbers sync aur QA verify karke localhost par
+preview do."
+
+
+--------------------------------------------------------------------------------
+5. SPECIAL AD-ONLY LANDING PAGE PROMPT (NON-INDEXED PAGE BANANE KE LIYE)
+--------------------------------------------------------------------------------
+
+"Instagram/Meta Ad ke liye ek naya dedicated landing page /lp/[offer-name] banao
+jisme GTM-5V9GMSVX, /analytics/track.js, aur Privacy/Terms footer link hon,
+par page par <meta name='robots' content='noindex, follow' /> aur firebase.json
+me X-Robots-Tag: noindex lagao, aur sitemap.xml / navbar se bahar rakho taaki
+ye sirf Ads ke liye chale aur Google me index na ho."
+
+
+--------------------------------------------------------------------------------
+6. QUICK TERMINAL COMMANDS (REFERENCE)
+--------------------------------------------------------------------------------
+  Site QA Check         : python tools/qa.py
+  Rebuild + Sync Counts : python tools/build.py
+  Pull GA4+GSC + Audit  : python analytics/fetch_google_data.py
+  Local Preview Server  : firebase serve --only hosting --port 5000
+  Deploy Live Site      : firebase deploy --only hosting
+================================================================================
