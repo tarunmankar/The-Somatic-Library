@@ -124,8 +124,9 @@ def render_schema(b, c):
     return '  <script type="application/ld+json">\n' + body + '\n  </script>'
 
 def render_cover(b, c):
+    cov = b.get("cover_3d") or b["cover"]
     return (
-        f'        <img src="../{b["cover"]}" alt="{esc(b["title"])} Book Cover — Tarun Mankar" class="book-cover-3d" loading="eager" />\n'
+        f'        <img src="../{cov}" alt="{esc(b["title"])} 3D Book Cover — Tarun Mankar" class="book-cover-3d" loading="eager" />\n'
         f'        <div class="single-rating-bar">\n'
         f'          <span class="star-gold">★★★★★</span>\n'
         f'          <span><strong>{b["rating"]} / 5</strong> ({b["reviews_count"]} verified reader reviews)</span>\n'

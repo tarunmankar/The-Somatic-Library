@@ -70,6 +70,9 @@ def run_qa():
         cover = b.get("cover", "")
         if not os.path.exists(cover):
             fail(f"Missing cover file '{cover}' for book '{slug}'")
+        cover_3d = b.get("cover_3d", "")
+        if not cover_3d or not os.path.exists(cover_3d):
+            fail(f"Missing 3D WebP cover '{cover_3d}' for book '{slug}'")
 
         # 2. Direct Amazon link rule
         links = b.get("links", {})
@@ -181,8 +184,11 @@ def run_qa():
     if extra_sm:
         fail(f"sitemap.xml has unexpected/unpublished URLs: {extra_sm}")
 
-    # 8. firebase.json redirects
+    # 8. firebase.json redirects & raw asset ignore
     fb = json.load(open("firebase.json", encoding="utf-8"))
+    ignores = fb.get("hosting", {}).get("ignore", [])
+    if "assets/all_covers/**" not in ignores:
+        fail("firebase.json should ignore raw 'assets/all_covers/**' masters")
     redir_sources = {r.get("source") for r in fb.get("hosting", {}).get("redirects", [])}
     missing_redir = sorted(f"/{slug}" for slug in seen_slugs if f"/{slug}" not in redir_sources)
     if missing_redir:

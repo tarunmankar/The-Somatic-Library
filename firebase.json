@@ -29,6 +29,7 @@
       "tools/**",
       "books_content.json",
       "covers_original_backup/**",
+      "assets/all_covers/**",
       "analytics/**/*.md",
       "analytics/**/*.csv",
       "analytics/gsc/**"

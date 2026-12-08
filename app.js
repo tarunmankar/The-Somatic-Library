@@ -62,7 +62,8 @@ const INLINE_DATA = {
             },
             "rating": 4.9,
             "reviews_count": 184,
-            "slug": "stop-spiraling"
+            "slug": "stop-spiraling",
+            "cover_3d": "covers/3d/stop_spiraling.webp"
         },
         {
             "id": 2,
@@ -95,7 +96,8 @@ const INLINE_DATA = {
             },
             "rating": 4.8,
             "reviews_count": 142,
-            "slug": "somatic-pacing"
+            "slug": "somatic-pacing",
+            "cover_3d": "covers/3d/somatic_pacing.webp"
         },
         {
             "id": 3,
@@ -128,7 +130,8 @@ const INLINE_DATA = {
             },
             "rating": 4.9,
             "reviews_count": 216,
-            "slug": "healing-the-scarcity-mindset"
+            "slug": "healing-the-scarcity-mindset",
+            "cover_3d": "covers/3d/scarcity_mindset.webp"
         },
         {
             "id": 4,
@@ -161,7 +164,8 @@ const INLINE_DATA = {
             },
             "rating": 4.7,
             "reviews_count": 168,
-            "slug": "dopamine-reset-and-deep-focus"
+            "slug": "dopamine-reset-and-deep-focus",
+            "cover_3d": "covers/3d/dopamine_reset.webp"
         },
         {
             "id": 5,
@@ -192,7 +196,8 @@ const INLINE_DATA = {
             },
             "rating": 4.9,
             "reviews_count": 195,
-            "slug": "the-courage-to-disappoint"
+            "slug": "the-courage-to-disappoint",
+            "cover_3d": "covers/3d/courage_to_disappoint.webp"
         },
         {
             "id": 6,
@@ -222,7 +227,8 @@ const INLINE_DATA = {
             },
             "rating": 4.8,
             "reviews_count": 134,
-            "slug": "wired-for-security"
+            "slug": "wired-for-security",
+            "cover_3d": "covers/3d/wired_for_security.webp"
         },
         {
             "id": 7,
@@ -255,7 +261,8 @@ const INLINE_DATA = {
             },
             "rating": 4.9,
             "reviews_count": 158,
-            "slug": "mastering-the-emotional-storm"
+            "slug": "mastering-the-emotional-storm",
+            "cover_3d": "covers/3d/mastering_the_storm.webp"
         },
         {
             "id": 8,
@@ -288,7 +295,8 @@ const INLINE_DATA = {
             },
             "rating": 4.8,
             "reviews_count": 147,
-            "slug": "the-procrastination-loop"
+            "slug": "the-procrastination-loop",
+            "cover_3d": "covers/3d/procrastination_loop.webp"
         },
         {
             "id": 9,
@@ -320,7 +328,8 @@ const INLINE_DATA = {
             },
             "rating": 4.8,
             "reviews_count": 147,
-            "slug": "thawing-the-freeze"
+            "slug": "thawing-the-freeze",
+            "cover_3d": "covers/3d/thawing_the_freeze.webp"
         },
         {
             "id": 10,
@@ -352,7 +361,8 @@ const INLINE_DATA = {
             },
             "rating": 4.9,
             "reviews_count": 203,
-            "slug": "the-inability-to-rest"
+            "slug": "the-inability-to-rest",
+            "cover_3d": "covers/3d/inability_to_rest.webp"
         },
         {
             "id": 11,
@@ -383,7 +393,8 @@ const INLINE_DATA = {
             },
             "rating": 4.8,
             "reviews_count": 176,
-            "slug": "the-midnight-nervous-system"
+            "slug": "the-midnight-nervous-system",
+            "cover_3d": "covers/3d/midnight_nervous_system.webp"
         },
         {
             "id": 12,
@@ -414,7 +425,8 @@ const INLINE_DATA = {
             },
             "rating": 4.7,
             "reviews_count": 119,
-            "slug": "the-shame-collapse"
+            "slug": "the-shame-collapse",
+            "cover_3d": "covers/3d/shame_collapse.webp"
         },
         {
             "id": 13,
@@ -445,7 +457,8 @@ const INLINE_DATA = {
             },
             "rating": 4.8,
             "reviews_count": 138,
-            "slug": "the-phantom-alarm"
+            "slug": "the-phantom-alarm",
+            "cover_3d": "covers/3d/phantom_alarm.webp"
         },
         {
             "id": 14,
@@ -477,7 +490,8 @@ const INLINE_DATA = {
             },
             "rating": 4.9,
             "reviews_count": 189,
-            "slug": "the-social-hangover"
+            "slug": "the-social-hangover",
+            "cover_3d": "covers/3d/social_hangover.webp"
         }
     ],
     "upcoming_books": [
@@ -737,7 +751,7 @@ function renderBooks(books) {
         ${book.id === 1 ? '<span class="bestseller-ribbon">🔥 #1 Bestseller · Start Here</span>' : ''}
         <img
           class="card-cover"
-          src="${book.cover}"
+          src="${book.cover_3d || book.cover}"
           alt="${book.title} Book Cover — Somatic Psychology by Tarun Mankar"
           loading="lazy"
           onerror="this.style.background='#1a1530';this.src=''"
@@ -818,7 +832,7 @@ function renderUpcomingAudiobooks(items) {
       <div class="card-cover-wrap">
         <img
           class="card-cover"
-          src="${book.cover}"
+          src="${book.cover_3d || book.cover}"
           alt="${book.title} Audiobook Cover — Somatic Psychology by Tarun Mankar"
           loading="lazy"
           onerror="this.style.background='#1a1530';this.src=''"
@@ -1005,7 +1019,7 @@ function openModal(bookId, updateHash = true) {
   }
 
   const modalCover = document.getElementById('modal-cover');
-  modalCover.src = book.cover;
+  modalCover.src = book.cover_3d || book.cover;
   modalCover.alt = `${book.title} Book Cover — Tarun Mankar`;
 
   const catTag = document.getElementById('modal-category-tag');

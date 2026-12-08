@@ -679,20 +679,25 @@ body {
   background: var(--bg-card-hover);
 }
 
-/* Cover Wrapper — STRICT 2:3 RATIO UNCROPPED */
+/* Cover Wrapper — Transparent 3D Book Showcase (4:5 Uncropped) */
 .card-cover-wrap {
   position: relative;
   width: 100%;
-  aspect-ratio: 2/3;
+  aspect-ratio: 4/5;
   overflow: hidden;
-  background: #0d101a;
+  padding: 16px 12px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 48%, rgba(212, 175, 55, 0.11) 0%, #0d101a 74%);
 }
 
 .card-cover {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
+  filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.75));
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -1344,8 +1349,8 @@ body {
 .modal-book-frame {
   position: relative;
   width: 100%;
-  max-width: 220px;
-  aspect-ratio: 2/3;
+  max-width: 245px;
+  aspect-ratio: 4/5;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1354,14 +1359,10 @@ body {
 .modal-cover {
   width: 100%;
   height: 100%;
-  aspect-ratio: 2/3;
+  aspect-ratio: 4/5;
   object-fit: contain;
   display: block;
-  border-radius: 6px;
-  box-shadow: 
-    0 22px 50px rgba(0, 0, 0, 0.85),
-    -6px 0 16px rgba(0, 0, 0, 0.5),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  filter: drop-shadow(0 24px 44px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 24px rgba(212, 175, 55, 0.18));
   transition: transform 0.4s ease;
 }
 
@@ -2270,19 +2271,20 @@ body {
 
 .buy-box-cover-wrap {
   width: 100%;
-  max-width: 200px;
-  aspect-ratio: 2 / 3;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  max-width: 215px;
+  aspect-ratio: 4 / 5;
+  overflow: visible;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .buy-box-cover {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
+  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.78)) drop-shadow(0 0 22px rgba(212, 175, 55, 0.16));
 }
 
 .buy-box-content {
@@ -2725,60 +2727,56 @@ body {
 
 .stack-card {
   position: absolute;
-  width: 220px;
-  height: 330px;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 25px rgba(212, 175, 55, 0.15);
+  width: 250px;
+  height: 315px;
+  overflow: visible;
+  background: transparent;
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  border: 1px solid rgba(212, 175, 55, 0.3);
 }
 
 .stack-card img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
+  filter: drop-shadow(0 20px 36px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 24px rgba(212, 175, 55, 0.14));
 }
 
 .card-back-left {
-  top: 35px;
-  left: 0;
+  top: 40px;
+  left: -10px;
   transform: rotate(-10deg) scale(0.9);
-  opacity: 0.82;
+  opacity: 0.86;
   z-index: 1;
 }
 
 .card-back-right {
-  top: 35px;
-  right: 0;
+  top: 40px;
+  right: -10px;
   transform: rotate(10deg) scale(0.9);
-  opacity: 0.82;
+  opacity: 0.86;
   z-index: 2;
 }
 
 .card-front-center {
   top: 15px;
-  left: 50px;
-  transform: scale(1.02);
+  left: 35px;
+  transform: scale(1.04);
   z-index: 3;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7), 0 0 35px rgba(212, 175, 55, 0.3);
-  border: 2px solid var(--gold);
 }
 
 .hero-book-stack:hover .card-back-left {
   transform: rotate(-15deg) translateX(-12px) scale(0.92);
-  opacity: 0.95;
+  opacity: 0.96;
 }
 
 .hero-book-stack:hover .card-back-right {
   transform: rotate(15deg) translateX(12px) scale(0.92);
-  opacity: 0.95;
+  opacity: 0.96;
 }
 
 .hero-book-stack:hover .card-front-center {
-  transform: scale(1.06) translateY(-6px);
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 45px rgba(212, 175, 55, 0.45);
+  transform: scale(1.08) translateY(-6px);
 }
 
 .stack-featured-tag {
