@@ -6,36 +6,26 @@
 
 ---
 
-## 🗂️ Project Structure
+## 🗂️ Clean 5-Pillar Project Structure
 
 ```
 The-Somatic-Library/
 │
-├── index.html            ← Single-page website (all sections inside)
-├── style.css             ← Complete design system (dark luxury theme)
-├── app.js                ← All interactivity logic
-├── books_data.json       ← ⭐ MASTER DATA FILE — edit this to add/update books
+├── [LIVE WEBSITE — Firebase Hosted Public Files]
+│   ├── index.html, quiz.html, articles.html, about.html, contact.html, privacy.html, terms.html
+│   ├── style.css, app.js, books_data.json, sitemap.xml, robots.txt
+│   ├── books/*.html         ← 17 auto-generated book sales pages
+│   ├── articles/*.html      ← 17 symptom-based SEO articles
+│   ├── covers/*.jpg         ← 2D flat covers (OG/Schema)
+│   ├── covers/3d/*.webp     ← Compressed 3D WebP covers (Books 01–22 ready)
+│   ├── assets/articles/     ← 17 editorial 3D blog banners (WebP)
+│   └── analytics/track.js   ← Public store-click & quiz event tracker
 │
-├── covers/               ← Book cover images for all 17 books
-│   ├── stop_spiraling.jpg
-│   ├── somatic_pacing.jpg
-│   ├── scarcity_mindset.jpg
-│   ├── dopamine_reset.jpg
-│   ├── courage_to_disappoint.jpg
-│   ├── wired_for_security.jpg
-│   ├── mastering_the_storm.jpg
-│   ├── procrastination_loop.jpg
-│   ├── thawing_the_freeze.jpg
-│   ├── inability_to_rest.jpg
-│   ├── midnight_nervous_system.jpg
-│   ├── shame_collapse.jpg
-│   ├── phantom_alarm.jpg
-│   ├── social_hangover.jpg
-│   ├── braced_body.jpg
-│   ├── imposter_alarm.jpg
-│   └── calm_alarm.jpg
-│
-└── README.md             ← This file
+├── tools/                   ← Build, 3D WebP compressor & 10-point QA engine (Firebase ignored)
+├── analytics/               ← GA4 (567495606) + Search Console API scripts & weekly reports
+├── promotion/               ← Unified growth playbooks: master-plan/, seo-strategy/, social/ (Firebase ignored)
+├── docs/                    ← Book catalog JSON & 01–17 book briefs (Firebase ignored)
+└── studio_raw/              ← Uncompressed raw studio masters & backups (Gitignored + Firebase ignored)
 ```
 
 ---

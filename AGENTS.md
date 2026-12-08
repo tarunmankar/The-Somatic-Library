@@ -28,14 +28,40 @@ to understand this codebase instantly without reading every file.
 
 ---
 
-## CODEBASE MAP
+## CODEBASE MAP (5 Clean Pillars)
 
-```
-index.html        ← Static shell, 9 sections, references style.css + app.js
-style.css         ← All styling, ~400 lines, CSS variables in :root
-app.js            ← All JS, ~200 lines, INLINE_DATA + fetch + render + modal + search
-books_data.json   ← Book data (author info + array of book objects)
-covers/*.jpg      ← Book cover images, referenced by relative path in books_data.json
+```text
+1. LIVE WEBSITE (Root & Static Assets — Deployed by Firebase)
+   index.html, quiz.html, articles.html, about.html, contact.html, privacy.html, terms.html
+   style.css, app.js, books_data.json, sitemap.xml, robots.txt
+   books/*.html          ← 17 generated book pages
+   articles/*.html       ← 17 companion SEO articles
+   covers/*.jpg          ← 2D flat covers (OG/Schema & fallback)
+   covers/3d/*.webp      ← Compressed transparent 3D WebP covers (all 22 ready)
+   assets/articles/*.webp← Editorial 3D blog banners (<75 KB WebP)
+   analytics/track.js    ← Public GA4/GTM store click tracker
+
+2. BUILD & QA TOOLS (Firebase ignored)
+   tools/build.py        ← Auto-syncs counts + INLINE_DATA, renders books/*.html & sitemap.xml
+   tools/qa.py           ← Automated 10-point QA check suite
+   tools/gen_3d_assets.py← Compresses studio_raw mockups -> covers/3d/*.webp & blog banners
+   tools/templates/      ← book.html shell
+   books_content.json    ← Per-book protocols, FAQs, related links
+
+3. ANALYTICS & API AUDIT HUB (track.js public; CSVs/scripts/credentials Firebase ignored; credentials gitignored)
+   analytics/fetch_google_data.py  ← Pulls live GA4 (567495606) + Search Console via Service Account
+   analytics/weekly_audit.py       ← Generates dated reports in analytics/reports/
+   analytics/gsc/, analytics/ga4/  ← API CSV snapshots
+
+4. PROMOTION STRATEGY HUB (Firebase ignored)
+   promotion/README.md             ← Master promotion index & active links
+   promotion/master-plan/          ← 00–09 core growth blueprints
+   promotion/seo-strategy/         ← Google Discover & symptom SEO playbook
+   promotion/social/               ← Instagram (@the.somatic.library), Facebook & WhatsApp guides
+
+5. BOOK DOCS & RAW STUDIO MASTERS (Firebase ignored; studio_raw/ gitignored)
+   docs/                 ← Book catalog reference JSON & 01–17 book markdown briefs
+   studio_raw/           ← Heavy uncompressed studio PSD/PNG/JPG covers & 3D mockups
 ```
 
 ---

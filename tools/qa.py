@@ -188,11 +188,12 @@ def run_qa():
     if extra_sm:
         fail(f"sitemap.xml has unexpected/unpublished URLs: {extra_sm}")
 
-    # 8. firebase.json redirects & raw asset ignore
+    # 8. firebase.json redirects & raw asset/doc ignores
     fb = json.load(open("firebase.json", encoding="utf-8"))
     ignores = fb.get("hosting", {}).get("ignore", [])
-    if "assets/all_covers/**" not in ignores:
-        fail("firebase.json should ignore raw 'assets/all_covers/**' masters")
+    for req_ign in ("studio_raw/**", "promotion/**", "tools/**", "docs/**"):
+        if req_ign not in ignores:
+            fail(f"firebase.json must ignore '{req_ign}' so internal docs/masters are not deployed")
     redir_sources = {r.get("source") for r in fb.get("hosting", {}).get("redirects", [])}
     missing_redir = sorted(f"/{slug}" for slug in seen_slugs if f"/{slug}" not in redir_sources)
     if missing_redir:

@@ -7,10 +7,7 @@
 
 Instagram par username short, memorable aur authoritative hona chahiye:
 
-1. **`@thesomaticlibrary`** ⭐ (Best & Most Recommended — exact match with www.somatic-library.com)
-2. **`@somatic.library`** (Clean & premium feel)
-3. **`@somaticlibrary`** (Alternative if available)
-4. **`@tarun.somatic`** (If personal brand angle is preferred)
+Active official handle: **`@the.somatic.library`** (`https://instagram.com/the.somatic.library`) · Facebook Page: `https://www.facebook.com/the.somatic.library/`
 
 ---
 
@@ -51,8 +48,9 @@ somatic-library.com
 
 ## 4. 🔗 LINK IN BIO SETUP
 
-- **Main Link:** `https://www.somatic-library.com`
-- **Link Text (Instagram CTA):** `Read Books & Audiobooks 📖`
+- **Main Bio Link:** `https://www.somatic-library.com/quiz` *(30-second quiz matches cold Reel viewers to their exact book)*
+- **Storefront Link:** `https://www.somatic-library.com`
+- **Link Text (Instagram CTA):** `Find Your Somatic Book (30s Quiz) 📖`
 
 ---
 

@@ -1,9 +1,10 @@
 .firebase/
 covers_original_backup/
-assets/all_covers/
+studio_raw/
 analytics/credentials/
 analytics/gsc/
 analytics/ga4/
+analytics/__pycache__/
 tools/__pycache__/
 *.pyc
 firebase-debug.log

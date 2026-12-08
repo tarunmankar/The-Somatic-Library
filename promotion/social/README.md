@@ -9,9 +9,10 @@ Welcome to your Instagram growth and book sales engine! This dedicated folder co
 
 | File | What's Inside | Purpose |
 |---|---|---|
-| [`01_PAGE_SETUP_AND_BIO.md`](file:///d:/my-apps/The-Somatic-Library/instagram-marketing/01_PAGE_SETUP_AND_BIO.md) | Usernames, SEO Display Names, High-converting Bio options, Story Highlights structure | Setup your page for maximum authority and trust |
-| [`02_VIRAL_REELS_PROMPTS.md`](file:///d:/my-apps/The-Somatic-Library/instagram-marketing/02_VIRAL_REELS_PROMPTS.md) | 10-second high-retention AI video prompts, on-screen text scripts, and sales captions | Viral reach, algorithmic distribution, and daily book sales |
-| [`03_DAILY_POSTS_CAROUSELS.md`](file:///d:/my-apps/The-Somatic-Library/instagram-marketing/03_DAILY_POSTS_CAROUSELS.md) | Multi-slide educational carousels and viral quote cards | Maximum saves, shares, and deep reader trust |
+| [`01_PAGE_SETUP_AND_BIO.md`](./01_PAGE_SETUP_AND_BIO.md) | Usernames, SEO Display Names, High-converting Bio options, Story Highlights structure | Setup your page for maximum authority and trust |
+| [`02_VIRAL_REELS_PROMPTS.md`](./02_VIRAL_REELS_PROMPTS.md) | 10-second high-retention AI video prompts, on-screen text scripts, and sales captions | Viral reach, algorithmic distribution, and daily book sales |
+| [`03_DAILY_POSTS_CAROUSELS.md`](./03_DAILY_POSTS_CAROUSELS.md) | Multi-slide educational carousels and viral quote cards | Maximum saves, shares, and deep reader trust |
+| [`04_WHATSAPP_AND_CHANNEL_POSTS.md`](./04_WHATSAPP_AND_CHANNEL_POSTS.md) | WhatsApp & Telegram broadcast channel prompts | Repeat audio listeners and direct community clicks |
 
 ---
 
@@ -24,11 +25,11 @@ Welcome to your Instagram growth and book sales engine! This dedicated folder co
            ↓
 [Profile Visit & Bio Link]
            ↓
-(Clicks link: https://www.somatic-library.com)
+(Clicks bio link: https://www.somatic-library.com/quiz)
            ↓
-[The Somatic Library Storefront]
+[30-Sec Body-Signal Quiz → Exact Book Match]
            ↓
-(Selects book → 1-Click Amazon Kindle / Paperback / Google Play Buy)
+(Selects book → 1-Click Amazon Kindle / Paperback / Google Play / ElevenReader Buy)
 ```
 
 ---

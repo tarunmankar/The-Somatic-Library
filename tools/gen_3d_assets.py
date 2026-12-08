@@ -55,7 +55,7 @@ def strip_emoji(s):
 def compress_3d_covers():
     out_dir = os.path.join("covers", "3d")
     os.makedirs(out_dir, exist_ok=True)
-    src_files = sorted(glob.glob(os.path.join("assets", "all_covers", "3d_mockups", "*.png")))
+    src_files = sorted(glob.glob(os.path.join("studio_raw", "all_covers", "3d_mockups", "*.png")))
     total_src = 0
     total_out = 0
     print("=== Compressing 22 3D Mockups -> covers/3d/*.webp ===")
