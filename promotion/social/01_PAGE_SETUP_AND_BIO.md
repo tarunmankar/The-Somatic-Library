@@ -70,8 +70,9 @@ somatic-library.com
 
 ## 6. 🚀 VIRAL CONTENT STRATEGY FOR DAILY BOOK SALES
 
-### Daily Posting Schedule:
-- **1 Reel per day** (Peak timing: 6:00 PM – 9:00 PM IST ya 8:00 AM EST for USA readers)
-- **1 Carousel / Quote Post per day** (Educational, High Save & Share rate)
-- **3-4 Stories per day** (Interactive polls, audio snippet, direct link sticker to somatic-library.com)
+### Daily Posting Schedule (USA Peak Hours in IST):
+- **1 Reel per day** — **6:30 PM – 9:30 PM IST** *(USA Morning 9:00 AM – 12:00 PM EST)* · Cross-post same Reel to **IG Reels + FB Reels + YouTube Shorts**
+- **1 Carousel / Quote Post per day** — **4:30 AM – 7:00 AM IST** *(USA Evening 7:00 PM – 9:30 PM EST — schedule via Meta Business Suite)*
+- **3–4 Stories per day** (Interactive polls, 10-sec ElevenReader audio snippet, direct link sticker to `https://www.somatic-library.com/quiz`)
+- **Pinned Comment on Every Reel:** `Comment "QUIZ" for the free 30-sec Somatic Book Finder link in your DM (ManyChat auto-DM)`
 

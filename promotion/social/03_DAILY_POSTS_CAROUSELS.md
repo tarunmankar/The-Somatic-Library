@@ -30,7 +30,7 @@
 - **Slide 6 (CTA - Book Sale):**  
   - Visual: 3D Book Cover of *Thawing the Freeze*  
   - Text: *"You don't need more willpower. You need to thaw the freeze from the body up."*  
-  - CTA: *Read the body-first guide · Link in bio @thesomaticlibrary*
+  - CTA: *Read the body-first guide · Link in bio @the.somatic.library*
 
 ---
 
@@ -83,7 +83,7 @@
 - **Slide 5 (CTA):**  
   - Visual: 3D Book Cover of *The Inability to Rest*  
   - Text: *"You do not need to earn your right to pause."*  
-  - CTA: *Get your somatic rest guide in bio @thesomaticlibrary*
+  - CTA: *Get your somatic rest guide in bio @the.somatic.library*
 
 ---
 

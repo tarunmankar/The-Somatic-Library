@@ -1,7 +1,17 @@
 # 🎬 100 VIRAL SOMATIC PSYCHOLOGY REELS — DEEP THOUGHTS ENGINE
 ### Pure Soul-Touching Wisdom | Zero Marketing/Sales Tone | High-Retention Cinematic Prompts
 
-> **Format Philosophy:** No cheap 'Buy my book' or 'Link in bio' sales pitches. Every reel is a profound, heart-touching psychological realization designed to make the viewer pause, feel deeply understood, save, and share. High follower growth and book sales naturally follow authentic authority.
+> **Format Philosophy:** Keep the 10-second video 100% pure, cinematic, and non-salesy so the algorithm pushes it to USA feeds. Then convert viewers into book buyers using the **Soft Pinned Comment / Auto-DM Bridge** below.
+
+### 💬 Ready-to-Paste Pinned Comment & Caption Last Line (Add to Every Reel)
+- **General / Any Reel (Quiz Funnel — Best Default):**
+  > `📖 Feeling this in your body? Comment "QUIZ" for the free 30-sec Somatic Book Finder link in your DM — or tap bio (@the.somatic.library).`
+- **Anxiety / Overthinking Reels (1–10):**
+  > `📖 Want the 60-second nervous system reset for this? Comment "SPIRAL" and I'll send you the direct link to Stop Spiraling ($4.99 Kindle / Audio).`
+- **Freeze / Exhaustion / Burnout Reels (11–30):**
+  > `📖 Stuck in functional freeze? Comment "FREEZE" for the body-first toolkit link (or tap bio @the.somatic.library).`
+
+> **USA Posting Rule:** Always post/schedule at **6:30 PM – 9:30 PM IST** (9 AM–12 PM EST) or **4:30 AM – 7:00 AM IST** (7 PM–9:30 PM EST), and upload the exact same 10-sec video to **Instagram Reels + Facebook Reels + YouTube Shorts**.
 
 ---
 

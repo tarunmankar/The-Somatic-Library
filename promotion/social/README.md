@@ -47,12 +47,27 @@ Welcome to your Instagram growth and book sales engine! This dedicated folder co
 
 ---
 
-## ⏰ RECOMMENDED DAILY POSTING SCHEDULE:
+## ⏰ RECOMMENDED DAILY POSTING SCHEDULE (USA TARGET — CONVERTED TO IST):
 
-- **6:00 PM – 8:30 PM IST:** Post 1 Reel (AI video + visceral hook + book CTA).
-- **11:00 AM – 2:00 PM IST:** Post 1 Carousel or Quote graphic.
-- **Daily Stories (3-4x):**
-  - Story 1: Poll or question box ("Do you struggle to rest without guilt?").
-  - Story 2: 10-second audio preview of an audiobook.
-  - Story 3: Link sticker to `somatic-library.com` with CTA: *"Read Book 1 Free Sample"*.
+> **Important:** Primary target audience is **USA / UK / Canada / Australia**. Never post at 11 AM–2 PM IST (that's 1:30 AM–4:30 AM EST when USA is asleep). Schedule via **Meta Business Suite** for exact USA peak hours:
+
+- **Slot 1 — USA Morning Peak:** **6:30 PM – 9:30 PM IST** *(9:00 AM – 12:00 PM EST)* → Post **1 Viral Reel** (cross-post the exact same video to **Instagram Reels + Facebook Reels + YouTube Shorts**).
+- **Slot 2 — USA Evening Peak:** **4:30 AM – 7:00 AM IST** *(7:00 PM – 9:30 PM EST — schedule ahead)* → Post **1 Carousel or Quote Graphic**.
+- **Daily Stories (3–4x during 6:30 PM – 11:30 PM IST):**
+  - Story 1: Poll or question box (*"Do you struggle to rest without guilt?"*).
+  - Story 2: 10-second audio preview from ElevenReader.
+  - Story 3: Link sticker to `https://www.somatic-library.com/quiz` with CTA: *"Find Your Book in 30 Secs 📖"*.
+
+---
+
+## 💬 HIGH-CONVERTING SOFT CTA & MANYCHAT AUTO-DM BRIDGE (5x–10x MORE CLICKS)
+
+Keep the **10-sec Reel video 100% pure & non-salesy** so it goes viral — then always add **1 soft conversion line** in the **last line of the caption** + **Pinned Comment**:
+
+```text
+📖 Feeling this in your chest? Comment "QUIZ" and I'll DM you the free 30-sec Somatic Book Finder (or tap the link in bio @the.somatic.library).
+```
+
+- **ManyChat Free Plan Setup:** Set trigger keyword **`QUIZ`** (or book keywords like **`SPIRAL`**, **`FREEZE`**, **`REST`**) → Auto-DM sends `https://www.somatic-library.com/quiz` (or the matching `/books/{slug}` page).
+- **Why this works:** Comments boost Instagram's algorithm reach AND deliver the direct clickable link straight to the buyer's DM!
 
