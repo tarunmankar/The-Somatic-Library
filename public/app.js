@@ -679,12 +679,24 @@ function getPaperbackPrice() {
   return currentCurrency === 'INR' ? '₹1,500' : '$11.99';
 }
 
+function getAmazonDomain() {
+  if (currentCurrency === 'INR') return 'www.amazon.in';
+  try {
+    const tz = (Intl && Intl.DateTimeFormat) ? Intl.DateTimeFormat().resolvedOptions().timeZone : '';
+    if (tz === 'Europe/London' || tz === 'Europe/Belfast') return 'www.amazon.co.uk';
+    if (/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Montreal|Regina|St_Johns|Moncton|Whitehorse|Yellowknife)/.test(tz)) return 'www.amazon.ca';
+    if (tz.startsWith('Australia/')) return 'www.amazon.com.au';
+    if (tz === 'Europe/Berlin' || tz === 'Europe/Vienna' || tz === 'Europe/Zurich') return 'www.amazon.de';
+    if (tz === 'Europe/Paris') return 'www.amazon.fr';
+  } catch (e) {}
+  return 'www.amazon.com';
+}
+
 function getAmazonUrl(url) {
   if (!url) return '';
-  if (currentCurrency === 'INR') {
-    return url.replace('https://www.amazon.com', 'https://www.amazon.in').replace('http://www.amazon.com', 'https://www.amazon.in');
-  }
-  return url;
+  const domain = getAmazonDomain();
+  if (domain === 'www.amazon.com') return url;
+  return url.replace('https://www.amazon.com', 'https://' + domain).replace('http://www.amazon.com', 'https://' + domain);
 }
 
 /* ── INIT ── */
@@ -811,16 +823,8 @@ function renderBooks(books) {
             </a>
           ` : ''}
           <div class="card-sub-links">
-            <div class="card-more-formats"
-              id="buy-btn-${book.id}"
-              onclick="event.stopPropagation();openModal(${book.id})"
-              role="button"
-              tabindex="0"
-              aria-label="View Paperback & Google Play options — ${book.title}">
-              Paperback &amp; Google Play ↓
-            </div>
-            <a href="/books/${slug}" class="card-details-link" onclick="event.stopPropagation()">
-              Full Protocols →
+            <a href="/books/${slug}" class="card-details-link" id="buy-btn-${book.id}" onclick="event.stopPropagation()">
+              Paperback, Google Play &amp; Details →
             </a>
           </div>
         </div>
@@ -1024,7 +1028,13 @@ function filterModalBuyOptions(fmt) {
 }
 
 function openModal(bookId, updateHash = true) {
-  const book = allBooks.find(b => b.id === bookId) || allUpcomingBooks.find(b => b.id === bookId);
+  const liveBook = allBooks.find(b => b.id === bookId);
+  if (liveBook) {
+    const liveSlug = liveBook.slug || getBookSlug(liveBook);
+    window.location.href = (window.location.protocol === 'file:') ? `books/${liveSlug}.html` : `/books/${liveSlug}`;
+    return;
+  }
+  const book = allUpcomingBooks.find(b => b.id === bookId);
   if (!book) return;
   currentOpenBookId = bookId;
   isModalOpen = true;
@@ -1456,25 +1466,14 @@ function initBookHashRouting() {
     
     const bookId = resolveBookIdFromHash(raw);
     if (bookId) {
-      // If landing directly on book hash (e.g. from an ad or shared link):
-      // Prepare history stack so that pressing browser Back button returns to the home page instead of exiting the site!
-      if (isInitial && history.replaceState && history.pushState) {
-        const cleanUrl = window.location.pathname + window.location.search;
-        history.replaceState({ page: 'home' }, '', cleanUrl);
-        history.pushState({ modalBookId: bookId }, '', '#' + raw);
-        modalHistoryPushed = true;
+      const source = (allBooks && allBooks.length) ? allBooks : INLINE_DATA.books;
+      const matchedBook = source.find(b => b.id === bookId);
+      if (matchedBook) {
+        const slug = matchedBook.slug || getBookSlug(matchedBook);
+        const dest = (window.location.protocol === 'file:') ? `books/${slug}.html` : `/books/${slug}`;
+        window.location.replace(dest);
+        return;
       }
-      
-      setTimeout(() => {
-        const el = document.getElementById(raw) || document.getElementById(`book-${bookId}`) || document.getElementById(`book-card-${bookId}`);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          el.classList.add('highlight-card');
-          setTimeout(() => el.classList.remove('highlight-card'), 2200);
-        }
-        openModal(bookId, false);
-        modalHistoryPushed = true;
-      }, isInitial ? 350 : 50);
     } else {
       if (isModalOpen) closeModalDom();
     }
