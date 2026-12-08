@@ -763,7 +763,7 @@ function renderBooks(books) {
       <span id="book-${book.id}" style="position:absolute;top:-80px;visibility:hidden;height:0;"></span>
       <span id="book-card-${book.id}" style="position:absolute;top:-80px;visibility:hidden;height:0;"></span>
       <div class="card-cover-wrap">
-        ${book.id === 1 ? '<span class="bestseller-ribbon">🔥 #1 Bestseller · Start Here</span>' : ''}
+        ${book.id === 1 ? '<span class="bestseller-ribbon">🔥 #1 Bestseller</span>' : ''}
         <img
           class="card-cover"
           src="${book.cover_3d || book.cover}"
@@ -785,8 +785,7 @@ function renderBooks(books) {
         </div>
         <div class="card-rating-line">
           <span class="card-stars">★★★★★</span>
-          <span class="card-rating-score">${getBookRating(book)}</span>
-          <span class="card-rating-count">(${getBookReviewsCount(book)})</span>
+          <span class="card-rating-count">Official Edition</span>
         </div>
         <h3 class="card-title"><a href="/books/${slug}" class="card-title-link" onclick="event.stopPropagation()">${book.title}</a></h3>
         <p class="card-subtitle">${book.subtitle}</p>
@@ -866,8 +865,7 @@ function renderUpcomingAudiobooks(items) {
         </div>
         <div class="card-rating-line">
           <span class="card-stars">★★★★★</span>
-          <span class="card-rating-score">${getBookRating(book)}</span>
-          <span class="card-rating-count">(${getBookReviewsCount(book)})</span>
+          <span class="card-rating-count">Official Edition</span>
         </div>
         <h3 class="card-title"><a href="/books/${slug}" class="card-title-link" onclick="event.stopPropagation()">${book.title}</a></h3>
         <p class="card-subtitle">${book.subtitle}</p>
@@ -981,6 +979,7 @@ function closeModalDom() {
   const overlay = document.getElementById('modal-overlay');
   if (overlay) overlay.classList.remove('open');
   document.body.style.overflow = '';
+  document.documentElement.style.overflow = '';
   currentOpenBookId = null;
   isModalOpen = false;
   modalHistoryPushed = false;
@@ -994,6 +993,7 @@ function closeModal() {
   const overlay = document.getElementById('modal-overlay');
   if (overlay) overlay.classList.remove('open');
   document.body.style.overflow = '';
+  document.documentElement.style.overflow = '';
 
   if (isModalOpen && modalHistoryPushed) {
     modalHistoryPushed = false;
@@ -1050,7 +1050,7 @@ function openModal(bookId, updateHash = true) {
 
   const starsEl = document.getElementById('modal-stars');
   if (starsEl) {
-    starsEl.textContent = `★★★★★ ${getBookRating(book)}/5 (${getBookReviewsCount(book)} Reviews)`;
+    starsEl.textContent = '★ Reader Favorite · Official Edition';
   }
 
   const badgesWrap = document.querySelector('.modal-format-badges');
@@ -1078,8 +1078,12 @@ function openModal(bookId, updateHash = true) {
   const buyGrid = document.getElementById('buy-grid');
   buyGrid.innerHTML = buildBuyOptions(book.links, book.title);
 
+  const buyModal = document.getElementById('buy-modal');
+  if (buyModal) buyModal.scrollTop = 0;
+
   document.getElementById('modal-overlay').classList.add('open');
   document.body.style.overflow = 'hidden';
+  document.documentElement.style.overflow = 'hidden';
 }
 
 function buildBuyOptions(links, bookTitle) {

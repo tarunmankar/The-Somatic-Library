@@ -59,7 +59,7 @@
   <noscript>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" />
   </noscript>
-  <link rel="stylesheet" href="../style.css?v=3.5" />
+  <link rel="stylesheet" href="../style.css?v=4.2" />
 
   <!-- Page Specific Ultra-CRO Styles -->
   <style>
@@ -284,16 +284,76 @@
       line-height: 1.6;
     }
     @media (max-width: 900px) {
+      .book-page-wrap {
+        padding: 72px 14px 48px;
+      }
+      .back-nav {
+        margin-bottom: 12px;
+        font-size: 0.85rem;
+      }
       .book-hero-grid {
         grid-template-columns: 1fr;
-        padding: 28px 20px;
-        gap: 32px;
+        padding: 18px 16px;
+        gap: 14px;
       }
-      .details-section {
-        padding: 28px 20px;
+      .book-cover-col {
+        gap: 8px;
+      }
+      .book-cover-3d {
+        max-width: 155px;
+      }
+      .single-rating-bar {
+        font-size: 0.78rem;
+        gap: 6px;
+        text-align: center;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .book-details-col {
+        gap: 10px;
+      }
+      .book-cat-badge {
+        font-size: 0.7rem;
+        padding: 4px 10px;
       }
       .single-book-title {
-        font-size: 2.1rem;
+        font-size: 1.55rem;
+        line-height: 1.18;
+      }
+      .single-book-sub {
+        font-size: 0.92rem;
+        line-height: 1.4;
+      }
+      .single-book-hook {
+        padding: 10px 14px;
+        font-size: 0.92rem;
+      }
+      .offer-timer-bar {
+        padding: 7px 10px;
+        margin-bottom: 6px;
+        font-size: 0.72rem;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .cta-button-group {
+        gap: 10px;
+        margin-top: 4px;
+      }
+      .btn-buy-kindle {
+        padding: 14px 18px;
+        font-size: 0.98rem;
+      }
+      .btn-buy-paperback {
+        padding: 12px 18px;
+        font-size: 0.92rem;
+      }
+      .btn-google-play {
+        padding: 11px 16px;
+        font-size: 0.88rem;
+      }
+      .details-section {
+        padding: 24px 16px;
+        margin-top: 28px;
       }
     }
   
@@ -539,7 +599,7 @@
         <img src="../covers/3d/imposter_alarm.webp" alt="The Imposter Alarm 3D Book Cover — Tarun Mankar" class="book-cover-3d" loading="eager" />
         <div class="single-rating-bar">
           <span class="star-gold">★★★★★</span>
-          <span><strong>4.7 / 5</strong> (143 verified reader reviews)</span>
+          <span><strong>Reader Favorite</strong> · Official Amazon, Google Play &amp; Audio Edition</span>
         </div>
       </div>
 

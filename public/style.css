@@ -69,6 +69,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -1248,7 +1249,9 @@ body {
 
 .footer-links {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
 }
 
 .footer-links a {
@@ -1272,6 +1275,7 @@ body {
   bottom: 0 !important;
   width: 100vw !important;
   height: 100vh !important;
+  height: 100dvh !important;
   z-index: 999999 !important;
   background: rgba(4, 5, 10, 0.88);
   backdrop-filter: blur(16px);
@@ -1279,6 +1283,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 24px;
+  overscroll-behavior: contain;
 }
 
 .modal-overlay.open {
@@ -1302,7 +1307,7 @@ body {
 
 @keyframes modalSlideUp {
   from { transform: translateY(30px) scale(0.98); opacity: 0; }
-  to   { transform: translateY(0) scale(1); opacity: 1; }
+  to   { transform: none; opacity: 1; }
 }
 
 .modal-close {
@@ -1429,7 +1434,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 8px 12px;
 }
 
 .modal-category-tag {
@@ -1509,7 +1515,7 @@ body {
 .buy-grid {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 18px;
 }
 
 /* Buy Option Cards */
@@ -1520,7 +1526,7 @@ body {
   background: var(--bg-surface);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
-  padding: 16px 20px;
+  padding: 20px 20px 16px;
   gap: 16px;
   text-decoration: none;
   transition: var(--transition);
@@ -3204,9 +3210,11 @@ body {
   }
 
   .sticky-sub {
-    font-size: 0.72rem;
+    font-size: 0.68rem;
     color: var(--gold);
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .sticky-bar-actions {
@@ -3612,5 +3620,304 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 4px;
+  }
+}
+
+/* ================================================================
+   MOBILE E-COMMERCE BOTTOM SHEET & 2-COL GRID FIXES (v4.2)
+   Clean native bottom-sheet popup, stacked thumb-friendly CTAs,
+   zero overlapping badges, zero horizontal card overflow.
+   ================================================================ */
+@media (max-width: 768px) {
+  /* Native-style Bottom Sheet Modal */
+  .modal-overlay {
+    padding: 0 !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    height: 100dvh !important;
+    overscroll-behavior: contain;
+  }
+
+  .modal {
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    max-height: 92dvh;
+    border-radius: 22px 22px 0 0;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    padding-bottom: env(safe-area-inset-bottom, 16px);
+    animation: modalSheetUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes modalSheetUp {
+    from { transform: translateY(60px); opacity: 0; }
+    to   { transform: none; opacity: 1; }
+  }
+
+  /* Sticky Close Button — stays pinned to top-right while scrolling */
+  .modal-close {
+    position: sticky;
+    top: 10px;
+    right: 12px;
+    align-self: flex-end;
+    margin: 10px 12px -46px 0;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
+    font-size: 1rem;
+    background: rgba(13, 16, 26, 0.94);
+    border: 1px solid var(--border-glow);
+    color: var(--text-bright);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+    z-index: 30;
+    flex-shrink: 0;
+  }
+
+  /* Compact Cover Header with Drag Handle */
+  .modal-cover-wrap {
+    width: 100%;
+    padding: 10px 16px 12px;
+    gap: 6px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    border-radius: 22px 22px 0 0;
+    background: linear-gradient(180deg, #151a2c 0%, #0d101a 100%);
+  }
+
+  .modal-cover-wrap::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.24);
+    margin: 0 auto 2px;
+  }
+
+  .modal-book-frame {
+    max-width: 80px;
+  }
+
+  /* Hide duplicate format pills on mobile — formats & prices are right below */
+  .modal-format-badges {
+    display: none;
+  }
+
+  .modal-info {
+    padding: 14px 16px 26px;
+    gap: 8px;
+  }
+
+  .modal-header-meta {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px 8px;
+  }
+
+  .modal-category-tag {
+    font-size: 0.66rem;
+  }
+
+  .modal-stars {
+    font-size: 0.72rem;
+    order: 3;
+    width: 100%;
+  }
+
+  .modal-share-btn {
+    margin-left: auto;
+    padding: 3px 9px;
+    font-size: 0.7rem;
+  }
+
+  .modal-title {
+    font-size: 1.28rem;
+    line-height: 1.22;
+  }
+
+  .modal-subtitle {
+    font-size: 0.8rem;
+    line-height: 1.38;
+  }
+
+  .modal-hook-wrap {
+    padding: 8px 12px;
+  }
+
+  .modal-hook {
+    font-size: 0.85rem;
+    line-height: 1.42;
+  }
+
+  .modal-desc {
+    font-size: 0.82rem;
+    line-height: 1.48;
+  }
+
+  .modal-full-page-link {
+    font-size: 0.8rem;
+    margin-top: 2px;
+    align-self: flex-start;
+  }
+
+  /* Buy Options Section */
+  .modal-buy-options {
+    margin-top: 6px;
+  }
+
+  .buy-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    margin-bottom: 10px;
+  }
+
+  .buy-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+  }
+
+  .instant-hint {
+    font-size: 0.72rem;
+  }
+
+  /* Horizontal Swipeable Format Tabs */
+  .modal-format-tabs {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+  }
+
+  .modal-format-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .modal-format-tab {
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 0.72rem;
+    padding: 7px 12px;
+  }
+
+  /* Buy Option Cards: Clean Vertical E-Commerce Stack (Zero Squish / Zero Collision) */
+  .buy-grid {
+    gap: 12px;
+  }
+
+  .buy-option {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px;
+    gap: 10px;
+    border-radius: 14px;
+  }
+
+  .buy-option:hover {
+    transform: none;
+  }
+
+  /* In-flow Badge: Never overlaps card above or text below */
+  .option-badge-top {
+    position: static;
+    align-self: flex-start;
+    font-size: 0.62rem;
+    letter-spacing: 0.05em;
+    padding: 3px 9px;
+    line-height: 1.3;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .buy-option-icon {
+    display: none;
+  }
+
+  .buy-option-info {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .buy-option-title {
+    font-size: 0.94rem;
+    flex-wrap: wrap;
+    gap: 6px;
+    line-height: 1.3;
+  }
+
+  .buy-option-sub {
+    font-size: 0.76rem;
+    line-height: 1.4;
+    margin-top: 4px;
+  }
+
+  .buy-cta-pill {
+    width: 100%;
+    justify-content: center;
+    padding: 11px 14px;
+    font-size: 0.84rem;
+    border-radius: 10px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .modal-trust-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 0.7rem;
+    line-height: 1.35;
+  }
+
+  /* Homepage 2-Column Mobile Book Cards: Strict Equal Widths, Zero Button Overflow */
+  .books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .book-card,
+  .card-body {
+    min-width: 0;
+  }
+
+  .bestseller-ribbon {
+    font-size: 0.6rem;
+    padding: 3px 8px;
+    top: 6px;
+    left: 6px;
+  }
+
+  .card-btn-amazon-direct,
+  .card-btn-eleven-direct {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+    font-size: 0.72rem;
+    padding: 8px 8px;
+    gap: 4px;
+    min-height: 36px;
+  }
+
+  .card-sub-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+  }
+
+  .footer {
+    padding-bottom: 88px;
   }
 }

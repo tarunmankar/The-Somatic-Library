@@ -134,7 +134,7 @@ def render_cover(b, c):
         f'        <img src="../{cov}" alt="{esc(b["title"])} 3D Book Cover — Tarun Mankar" class="book-cover-3d" loading="eager" />\n'
         f'        <div class="single-rating-bar">\n'
         f'          <span class="star-gold">★★★★★</span>\n'
-        f'          <span><strong>{b["rating"]} / 5</strong> ({b["reviews_count"]} verified reader reviews)</span>\n'
+        f'          <span><strong>Reader Favorite</strong> · Official Amazon, Google Play &amp; Audio Edition</span>\n'
         f'        </div>'
     )
 
