@@ -198,148 +198,66 @@ The HTML is divided into these sections (in order):
 | Platform | URL |
 |---|---|
 | Amazon Author Store | https://www.amazon.com/stores/Tarun-Mankar/author/B0BTBLH2SN |
-| ElevenReader Hub (16 audiobooks) | https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un |
+| ElevenReader Hub | https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un |
 | Google Play Books | https://play.google.com/store/search?q=Tarun+Mankar&c=books |
+| Instagram | https://instagram.com/the.somatic.library |
+| Facebook | https://www.facebook.com/the.somatic.library/ |
 
 ---
 
-## 📚 Complete Book Catalog (All Published Titles)
+## 📚 Live Published Catalog (`17` Books Across All `5` Platforms)
 
-### Amazon + Google Play + ElevenReader (5 flagship titles)
+Every book below (`01–17`) is live across **Amazon Kindle**, **Amazon Paperback**, **Google Play Books**, **Google Play Audiobook**, and **ElevenReader**, with dedicated book pages under `public/books/{slug}.html`, 3D WebP covers under `public/covers/3d/`, and companion SEO articles under `public/articles/`.
 
-| # | Title | Amazon Kindle | Amazon PB | Google eBook | Google Audio | ElevenReader |
-|---|---|---|---|---|---|---|
-| 1 | **Stop Spiraling** | [Kindle](https://www.amazon.com/dp/B0HN23T4GD) | [PB](https://www.amazon.com/dp/B0HN2V5MK9) | [eBook](https://play.google.com/store/books/details/Tarun_Mankar_Stop_Spiraling?id=QvkZEgAAQBAJ) | [Audio](https://play.google.com/store/audiobooks/details?id=AQAAAEBGJm1mOM) | [Listen](https://elevenreader.io/audiobooks/stop-spiraling-audiobook/upo1o3x59kDS52xOIg6B) |
-| 2 | **Somatic Pacing** | [Kindle](https://www.amazon.com/dp/B0HN53MBXP) | [PB](https://www.amazon.com/dp/B0HN54HSS4) | [eBook](https://play.google.com/store/books/details/Tarun_Mankar_Somatic_Pacing?id=xXcbEgAAQBAJ) | [Audio](https://play.google.com/store/audiobooks/details?id=AQAAAEBGllTWAM) | [Listen](https://elevenreader.io/audiobooks/somatic-pacing-audiobook/oh8YwXf7nPdM42c4amjG) |
-| 3 | **Healing The Scarcity Mindset** | [Kindle](https://www.amazon.com/dp/B0HNJVFK7S) | [PB](https://www.amazon.com/dp/B0HNJYXX62) | [eBook](https://play.google.com/store/books/details/Tarun_Mankar_Healing_The_Scarcity_Mindset?id=NZcbEgAAQBAJ) | [Audio](https://play.google.com/store/audiobooks/details?id=AQAAAEBGfi8-eM) | [Listen](https://elevenreader.io/audiobooks/healing-the-scarcity-mindset-audiobook/gbsUy9RuUMREED5fuFTb) |
-| 4 | **Dopamine Reset and Deep Focus** | [Kindle](https://www.amazon.com/dp/B0HNXS4H2Q) | [PB](https://www.amazon.com/dp/B0HNXWCKQK) | [eBook](https://play.google.com/store/books/details/Tarun_Mankar_Dopamine_Reset_and_Deep_Focus?id=jxcdEgAAQBAJ) | [Audio](https://play.google.com/store/audiobooks/details?id=AQAAAEBGAVhBDM) | [Listen](https://elevenreader.io/audiobooks/dopamine-reset-and-deep-focus-audiobook/0OoDHxWEdG2lNNbpAUjY) |
-| 5 | **The Courage to Disappoint** | [Kindle](https://www.amazon.com/dp/B0HP8D7JRT) | [PB](https://www.amazon.com/dp/B0HP8MQL2P/ref=tmm_pap_swatch_0) | [eBook](https://play.google.com/store/books/details?id=1WIhEgAAQBAJ) | [Audio](https://play.google.com/store/audiobooks/details?id=AQAAAEBGXVkdDM) | [Listen](https://elevenreader.io/authors/tarun-mankar-audiobooks/i0rp0wAezs9Jt1lGd2un) |
+- Source of truth for live books: `public/books_data.json`
+- Full catalog reference table (`01–17` + descriptions): [docs/README.md](./docs/README.md)
 
-### ElevenReader-Only Audiobooks (12 additional titles)
-
-| # | Title | Duration | Price | ElevenReader Link |
-|---|---|---|---|---|
-| 6 | **Wired for Security** | 2h 51m | Free | [Listen](https://elevenreader.io/audiobooks/wired-for-security-audiobook/We5ZO64fc78yTgapRRMp) |
-| 7 | **Mastering the Emotional Storm** | 2h 58m | Free | [Listen](https://elevenreader.io/audiobooks/mastering-the-emotional-storm-audiobook/5Y6hOQqRHU1zSc4a2vid) |
-| 8 | **The Procrastination Loop** | 2h 56m | Free | [Listen](https://elevenreader.io/audiobooks/the-procrastination-loop-audiobook/J6A32ugNYybFvpQ6Yn4e) |
-| 9 | **Thawing the Freeze** | 2h 50m | Free | [Listen](https://elevenreader.io/audiobooks/thawing-the-freeze-audiobook/Q4N4nQufjtoEZGY8lokC) |
-| 10 | **The Inability to Rest** | 3h 01m | Ultra only | [Listen](https://elevenreader.io/audiobooks/the-inability-to-rest-audiobook/qBubDX1BrUqKzykGhR48) |
-| 11 | **The Midnight Nervous System** | 2h 58m | $2.99 | [Listen](https://elevenreader.io/audiobooks/the-midnight-nervous-system-audiobook/6yrBCzAWhxVJRY05oWn5) |
-| 12 | **The Shame Collapse** | 2h 49m | $2.99 | [Listen](https://elevenreader.io/audiobooks/the-shame-collapse-audiobook/xVjNhuNLLotGmkw8ZqFl) |
-| 13 | **The Phantom Alarm** | 3h 38m | $4.99 | [Listen](https://elevenreader.io/audiobooks/the-phantom-alarm-audiobook/k6Ou7tzSkcXbcz8Tvlfq) |
-| 14 | **The Social Hangover** | 3h 04m | Free | [Listen](https://elevenreader.io/audiobooks/the-social-hangover-audiobook/Isl2ldQ1r3KtFN6hTTpu) |
-| 15 | **The Braced Body** | 2h 54m | Free | [Listen](https://elevenreader.io/audiobooks/the-braced-body-audiobook/JmIsSXo9af01O77XRBG8) |
-| 16 | **The Imposter Alarm** | 3h 12m | Free | [Listen](https://elevenreader.io/audiobooks/the-imposter-alarm-audiobook/jiZpOzGMWHEVK2zNC4Q1) |
-| 17 | **The Calm Alarm** | 2h 55m | Free | [Listen](https://elevenreader.io/audiobooks/the-calm-alarm-audiobook/yUJBhW1HG0U6Jj9pLSxg) |
-
-> 📌 **Note:** Books 6–17 are currently ElevenReader-only. To add them to the website grid, add their cover images in `covers/` and create entries in `books_data.json` with only `elevenreader` link populated (amazon/google links can be omitted or set to `""` — the buy modal only shows platforms with valid links).
+*(Pre-compressed 3D WebP covers for upcoming Books `18–22` — `intimacy_armor.webp`, `unruly_brain.webp`, `good_child_trap.webp`, `nervous_stomach.webp`, `grief_hold.webp` — are already stored in `public/covers/3d/`.)*
 
 ---
 
-## ➕ How to Add a New Book (Step-by-Step)
+## ➕ How to Add a New Book (`18–22` etc.)
 
-### Step 1: Get the cover image
-Download from Google Play Books (high-res):
-```
-https://play.google.com/books/publisher/content/images/frontcover/{GOOGLE_BOOK_ID}?fife=w1200-h1800
-```
-Save as `covers/your_book_name.jpg`
+See [AGENTS.md](./AGENTS.md) and [🔴_WEEKLY_AUDIT_AND_PROMPTS.txt](./%F0%9F%94%B4_WEEKLY_AUDIT_AND_PROMPTS.txt) for exact AI prompts and steps. Short version:
 
-### Step 2: Add entry to `books_data.json`
-
-Open `books_data.json` and add a new object to the `"books"` array:
-
-```json
-{
-  "id": 5,
-  "title": "Your Book Title",
-  "subtitle": "Short tagline for the card",
-  "hook": "One visceral emotional question that hits the reader?",
-  "hook_sub": "One follow-up sentence that twists the knife.",
-  "description": "2-3 sentence description for the buy modal.",
-  "category": "anxiety",
-  "category_label": "Relationship Anxiety & Attachment",
-  "cover": "covers/your_book_name.jpg",
-  "keywords": ["keyword1", "keyword2", "keyword3"],
-  "links": {
-    "amazon_ebook":      "https://www.amazon.com/dp/YOUR_KINDLE_ASIN",
-    "amazon_paperback":  "https://www.amazon.com/dp/YOUR_PAPERBACK_ASIN",
-    "google_ebook":      "https://play.google.com/store/books/details/...",
-    "google_audio":      "https://play.google.com/store/audiobooks/details?id=...",
-    "elevenreader":      "https://elevenreader.io/audiobooks/your-book-slug/ID"
-  }
-}
-```
-
-### Step 3: Mirror the same entry in `app.js`
-
-Open `app.js`, find the `INLINE_DATA` constant at the top, and paste the **same JSON object** into its `"books"` array. This keeps the local fallback in sync.
-
-### Step 4: Done! ✅
-
-Open `index.html` in browser — the new card appears automatically.
-
----
-
-## 🎨 Available Book Categories
-
-| `category` value | `category_label` | Filter Tab |
-|---|---|---|
-| `anxiety` | Relationship Anxiety & Attachment | "Anxiety & Attachment" |
-| `burnout` | Burnout & Energy Pacing | "Burnout & Energy" |
-| `focus` | Dopamine & Focus | "Dopamine & Focus" |
-| `money` | Money Panic & Scarcity | "Money & Scarcity" |
-
-**To add a new category:**
-1. Use a new `category` string in the book object (e.g., `"grief"`)
-2. Add a new filter button in `index.html`:
-   ```html
-   <button class="filter-btn" data-filter="grief" onclick="filterBooks('grief')">Grief & Loss</button>
+1. Ensure 2D JPG (`public/covers/new_book.jpg`) and 3D WebP (`public/covers/3d/new_book.webp`) exist.
+2. Add the book object (`slug`, `cover`, `cover_3d`, and all 5 store URLs) to `public/books_data.json`.
+3. Add protocols, FAQs, and related links to `tools/books_content.json`.
+4. Add the static card to `public/index.html`, the clean `/{slug}` `301` redirect to `firebase.json`, and the companion SEO article + 3D blog banner (`python tools/gen_3d_assets.py`) to `public/articles.html`.
+5. Run:
+   ```bash
+   python tools/build.py
    ```
-3. Done — no JS changes needed.
+   This automatically syncs `public/app.js` (`INLINE_DATA`), all book counts across `public/`, regenerates `public/books/*.html` + `public/sitemap.xml`, and runs the 10-point QA check (`tools/qa.py`).
 
 ---
 
-## 🚀 Deployment Guide
+## 🎨 Book Categories (`5` Filter Tabs)
 
-### Option 1: GitHub Pages (Free, Recommended)
-```bash
-git add .
-git commit -m "Website launch"
-git push origin main
-# Go to: GitHub repo > Settings > Pages > Source: main branch
-# Live at: https://yourusername.github.io/The-Somatic-Library/
-```
-
-### Option 2: Netlify (Drag & Drop, Easiest)
-1. Go to [netlify.com](https://netlify.com) → Log in
-2. Drag the entire `The-Somatic-Library/` folder onto the deploy area
-3. Get instant live URL (e.g., `tarun-books.netlify.app`)
-4. Optional: Add custom domain
-
-### Option 3: Vercel
-```bash
-npm install -g vercel
-vercel deploy
-```
-
-> ✅ No build step needed. No `node_modules`. No `package.json`. Pure HTML/CSS/JS — works on ANY static host.
+| `category` value | `category_label` | Live Count |
+|---|---|---:|
+| `anxiety` | Anxiety &amp; Attachment | 6 |
+| `burnout` | Burnout &amp; Energy | 4 |
+| `emotional` | Emotional Regulation | 4 |
+| `focus` | Dopamine &amp; Focus | 2 |
+| `money` | Money &amp; Scarcity | 1 |
 
 ---
 
-## 🧪 Local Development
+## 🚀 Local Preview, Audit & Deployment
 
-**Method 1: Double-click** `index.html` — Opens in browser immediately. The inline data fallback ensures everything works.
-
-**Method 2: Local server** (if you want `fetch()` to work from JSON file):
 ```bash
-# Python
-python -m http.server 8080
+# Local preview (serves from public/)
+firebase serve --only hosting --port 5000
 
-# Node.js
-npx serve .
+# Run QA only
+python tools/qa.py
 
-# Then open: http://localhost:8080
+# Weekly GA4 (567495606) + Search Console API audit
+python analytics/fetch_google_data.py
+
+# Deploy live website (deploys ONLY public/ — 110 files)
+firebase deploy --only hosting
 ```
 
 ---
@@ -348,63 +266,11 @@ npx serve .
 
 | Task | What to edit |
 |---|---|
-| Change book hook/description | `books_data.json` → find the book → update `hook` or `description` |
-| Update a buy link | `books_data.json` → find the book → update the relevant `links.*` URL |
-| Change author bio | `index.html` → find `#author-bio-text` → edit the `<p>` content |
-| Change hero tagline | `index.html` → find `#hero-title` → edit the `<h1>` content |
-| Change color scheme | `style.css` → edit CSS variables in `:root {}` |
-| Change fonts | `index.html` → update Google Fonts `<link>` URL + update `style.css` font-family references |
-| Add a new cover image | Drop `.jpg` into `covers/` folder, reference in `books_data.json` as `"cover": "covers/filename.jpg"` |
-
----
-
-## 🤖 Notes for AI Assistants
-
-If you are an AI model helping maintain or extend this project, here is what you need to know:
-
-1. **This is a static website.** No React, no Vue, no build tools, no `node_modules`. Pure HTML + CSS + JS.
-
-2. **The data layer is `books_data.json`.** Adding new books = adding JSON entries here. No template changes needed.
-
-3. **`app.js` has two data sources:**
-   - Primary: `books_data.json` (fetched via `fetch()`) — used when deployed
-   - Fallback: `INLINE_DATA` constant at top of file — used when opened locally as `file://`
-   - **Both must be kept in sync** when books are added.
-
-4. **Design system uses CSS variables in `:root`.** To change colors or spacing, edit variables — not individual rules.
-
-5. **The modal is pre-rendered in HTML** (`#modal-overlay`). `app.js` just populates its fields and toggles `.open` class.
-
-6. **Book cover images** are sourced from Google Play Books using this URL pattern:
-   ```
-   https://play.google.com/books/publisher/content/images/frontcover/{BOOK_ID}?fife=w1200-h1800
-   ```
-   Where `BOOK_ID` is the `id=` parameter from the Google Play Books URL.
-
-7. **Unique element IDs** are on every interactive element for easy browser testing and automation.
-
----
-
-## 📜 Tech Stack
-
-| Technology | Version | Purpose |
-|---|---|---|
-| HTML5 | — | Structure |
-| CSS3 | — | Styling, animations, glassmorphism |
-| Vanilla JavaScript | ES6+ | Interactivity, data rendering |
-| Google Fonts | — | `Outfit` + `Playfair Display` |
-| JSON | — | Book data storage |
-
-No npm. No build step. No dependencies to install.
-
----
-
-## 📝 Changelog
-
-| Date | Change |
-|---|---|
-| Oct 2026 | Full catalog expansion — 17 books, 17 audiobooks, 5 emotional categories, high-res covers & multi-retailer buy options |
-| Oct 2025 | Initial launch — 4 books, dark luxury design |
+| Add/edit book links, ratings, hooks | `public/books_data.json` → run `python tools/build.py` |
+| Edit book page protocols/FAQs/template | `tools/books_content.json` or `tools/templates/book.html` → run `python tools/build.py` |
+| Regenerate 3D covers & blog banners | `tools/gen_3d_assets.py` (reads `studio_raw/`) |
+| Change styling / colors | `public/style.css` (`:root` CSS variables) |
+| Weekly SEO & CTR audit | `python analytics/fetch_google_data.py` → check `analytics/reports/` |
 
 ---
 

@@ -21,7 +21,7 @@ to understand this codebase instantly without reading every file.
 1. **DO NOT introduce React, Vue, Angular, or any framework.** This is intentionally vanilla JS.
 2. **DO NOT add npm/package.json/node_modules.** No build process allowed.
 3. **DO NOT use TailwindCSS.** Custom CSS with CSS variables is the design system.
-4. **ALWAYS update BOTH `books_data.json` AND `INLINE_DATA` in `app.js`** when adding books.
+4. **ALWAYS keep `public/books_data.json` AND `INLINE_DATA` in `public/app.js` in sync** (running `python tools/build.py` handles this automatically).
 5. **DO NOT break the fallback mechanism** in `loadBooks()` — it's essential for local previewing.
 6. **Preserve all CSS variable names** in `:root` — they are referenced throughout the file.
 7. **NEVER use `mybook.to` or any URL shortener.** Amazon links MUST ALWAYS be direct official URLs: `https://www.amazon.com/dp/{ASIN}`. This is a strict inviolable rule.
@@ -33,7 +33,7 @@ to understand this codebase instantly without reading every file.
 ```text
 1. LIVE WEBSITE (`public/` — Deployed as Firebase Web Root `/`)
    public/index.html, quiz.html, articles.html, about.html, contact.html, privacy.html, terms.html
-   public/style.css, app.js, books_data.json, sitemap.xml, robots.txt
+   public/style.css, public/app.js, public/books_data.json, public/sitemap.xml, public/robots.txt
    public/books/*.html          ← 17 generated book pages
    public/articles/*.html       ← 17 companion SEO articles
    public/covers/*.jpg          ← 2D flat covers (OG/Schema & fallback)
